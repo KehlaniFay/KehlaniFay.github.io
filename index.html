@@ -1427,6 +1427,32 @@
         .nav-group-btn { padding: 0.3rem 0.42rem; font-size: 0.8rem; }
         .nav-group-btn::after { left: 0.42rem; right: 0.42rem; bottom: -0.57rem; }
       }
+
+      /* publication thumbnails centred in their card */
+      .publication-item, .pub-group .publication-item { align-items: center; }
+      .publication-thumbnail { align-self: center; display: flex; flex-direction: column; justify-content: center; }
+      .publication-thumbnail video, .publication-thumbnail img { margin: 0 auto; }
+
+      /* Beyond Research: heading and tabs on one row */
+      .beyond-head {
+        position: relative; display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap;
+        column-gap: 1.5rem; row-gap: 0.3rem; border-bottom: 1px solid var(--af-divider); margin: 0 0 1.4rem;
+      }
+      .beyond-head::after {
+        content: ""; position: absolute; left: 0; bottom: -2px; width: 56px; height: 3px; border-radius: 2px; background: var(--af-theme);
+      }
+      .beyond-head h2 {
+        font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 2.1rem; letter-spacing: -0.01em;
+        border: none; margin: 0; padding: 0 0 0.7rem;
+      }
+      .beyond-head h2::after { display: none; }
+      .beyond-head .tabbar { border-bottom: none; margin: 0; }
+      .beyond-head .tab { margin-bottom: -1px; padding-bottom: 0.75rem; }
+      @media (max-width: 640px) {
+        .beyond-head { align-items: stretch; }
+        .beyond-head h2 { width: 100%; padding-bottom: 0.2rem; }
+        .beyond-head::after { display: none; }
+      }
       .af-links { margin-top: 0.5rem; justify-content: flex-start; }
       @media (max-width: 768px) {
         #container { grid-template-columns: 1fr; }
@@ -1828,11 +1854,13 @@
       <!-- /Publications section-box -->
 
       <section class="section-box" id="beyond">
+      <div class="beyond-head">
       <h2>Beyond Research</h2>
       <div class="tabbar" role="tablist" aria-label="Beyond research">
         <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="true"><span class="tab-emoji" aria-hidden="true">🛠️</span>Projects</button>
         <button class="tab" role="tab" id="tab-art" aria-controls="art" aria-selected="false" tabindex="-1"><span class="tab-emoji" aria-hidden="true">🎨</span>Art</button>
         <button class="tab" role="tab" id="tab-adventures" aria-controls="adventures" aria-selected="false" tabindex="-1"><span class="tab-emoji" aria-hidden="true">🏔️</span>Adventures</button>
+      </div>
       </div>
 
       <div class="tabpanel" id="projects" role="tabpanel" aria-labelledby="tab-projects">
