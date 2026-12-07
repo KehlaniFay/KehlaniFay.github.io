@@ -1,0 +1,2256 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <!-- Google analytics tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-STGLQW4BJX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-STGLQW4BJX');
+    </script>
+
+    <!-- Title -->
+    <title>Kehlani Fay</title>
+    <meta name="description" content="Kehlani Fay is a Ph.D. student at UC San Diego working on generative design and control for robot co-design and design discovery.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kehlani Fay">
+    <meta property="og:description" content="Ph.D. student at UC San Diego working on generative design and control for robot co-design.">
+    <meta property="og:url" content="https://kehlanifay.github.io/">
+    <meta property="og:image" content="https://kehlanifay.github.io/images/profile-color.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@Kehlani_Fay">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+    
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <script>
+      (function () { try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {} })();
+    </script>
+
+    <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#15181e" media="(prefers-color-scheme: dark)">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+    
+    <style>
+      /* Global Styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --accent: #93c8ff;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        background-color: #0a0d13;
+        color: #e6eaf0;
+        line-height: 1.7;
+        font-size: 16px;
+        padding: 0;
+        margin: 0;
+      }
+
+      a {
+        color: #8d99ac;
+        text-decoration: none;
+        transition: color 0.2s ease;
+        border-bottom: 1px solid transparent;
+      }
+
+      a:hover {
+        color: #ffffff;
+        border-bottom: 1px solid #8d99ac;
+      }
+
+      /* Main Container */
+      #main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2.5rem 2rem 6rem 2rem;
+      }
+
+      /* Header Section */
+      #about {
+        margin-bottom: 1rem;
+      }
+
+      #container {
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        gap: 3rem;
+        align-items: center;
+        margin-bottom: 3rem;
+      }
+
+      #intro-image {
+        position: relative;
+        margin-top: 0.75rem;
+      }
+
+      #intro-image img {
+        width: 100%;
+        border-radius: 4px;
+        display: block;
+      }
+
+      #header-content {
+        padding-top: 0;
+      }
+
+      /* Top bar — name on the left, section links on the right; stays pinned while scrolling. */
+      #topbar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background-color: rgba(10, 13, 19, 0.92);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-bottom: 1px solid #232b38;
+      }
+
+      .topbar-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 0.6rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .topbar-name,
+      .topbar-name:hover {
+        border-bottom: none;
+      }
+
+      .topbar-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.25rem;
+      }
+
+      .topbar-links a {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #9ba6b7;
+        padding: 0.35rem 0.7rem;
+        border-radius: 6px;
+        border-bottom: none;
+      }
+
+      .topbar-links a:hover {
+        color: #ffffff;
+        background-color: #131924;
+        border-bottom: none;
+      }
+
+      .topbar-links a.active {
+        color: #ffffff;
+        background-color: #131924;
+        box-shadow: inset 0 -2px 0 var(--accent);
+      }
+
+      /* Keep section headings clear of the sticky bar when jumped to. */
+      html {
+        scroll-padding-top: 4.5rem;
+      }
+
+      h1 {
+        font-family: 'Crimson Text', serif;
+        font-size: 1.7rem;
+        font-weight: 600;
+        color: #ffffff;
+        line-height: 1.1;
+        letter-spacing: 0.01em;
+      }
+
+      h1 {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      .banner-robot {
+        width: 2.2rem;
+        height: 2.2rem;
+        transform-origin: 50% 90%;
+        cursor: pointer;
+      }
+
+      .banner-robot:hover {
+        animation: robot-wiggle 0.6s ease-in-out;
+      }
+
+      /* Custom screen-bot: floats, blinks, smiles ^ ^, antenna wobbles and glows. */
+      .banner-robot {
+        overflow: visible;
+      }
+
+      .banner-robot * {
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+
+      .robot-bob { animation: robot-bob 2.6s ease-in-out infinite; }
+      .robot-antenna { animation: robot-antenna 2.6s ease-in-out infinite; transform-origin: 50% 100%; }
+      .robot-bulb { animation: robot-beep 1.6s ease-in-out infinite; }
+      .robot-pill { animation: robot-blink 3.5s infinite; }
+      .robot-eyes-open { animation: robot-eyes-open 5s infinite; }
+      .robot-eyes-happy { animation: robot-eyes-happy 5s infinite; }
+
+      @keyframes robot-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+      @keyframes robot-antenna { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(8deg); } }
+      @keyframes robot-beep { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes robot-blink { 0%, 44%, 50%, 100% { transform: scaleY(1); } 47% { transform: scaleY(0.08); } }
+      @keyframes robot-eyes-open { 0%, 48%, 90%, 100% { opacity: 1; } 52%, 86% { opacity: 0; } }
+      @keyframes robot-eyes-happy { 0%, 48%, 90%, 100% { opacity: 0; } 52%, 86% { opacity: 1; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .banner-robot, .banner-robot * { animation: none !important; }
+        .robot-eyes-happy { opacity: 0; }
+      }
+
+      @keyframes robot-wiggle {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(-12deg); }
+        75% { transform: rotate(12deg); }
+      }
+
+      .social-links {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1.3rem;
+        margin-top: 1.1rem;
+      }
+
+      .social-links a {
+        color: #ffffff;
+        font-size: 1.4rem;
+        line-height: 1;
+        border: none;
+        transition: color 0.2s ease, transform 0.2s ease;
+      }
+
+      .social-links a:hover {
+        color: var(--accent);
+        border: none;
+        transform: translateY(-2px);
+      }
+
+      .social-links svg {
+        width: 1em;
+        height: 1em;
+        fill: currentColor;
+        display: block;
+      }
+
+      #intro-text p {
+        color: #ffffff;
+        line-height: 1.8;
+        margin-bottom: 1.2rem;
+        font-size: 1rem;
+      }
+
+      #intro-text a {
+        color: #e8ecf2;
+        border-bottom: 1px solid #5d6a7e;
+      }
+
+      #intro-text a:hover {
+        color: var(--accent);
+        border-bottom: 1px solid var(--accent);
+      }
+
+      h2 {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #ffffff;
+        margin-bottom: 2rem;
+        margin-top: 3rem;
+        font-family: 'Crimson Text', serif;
+        padding-bottom: 0.5rem;
+        border-bottom: 1px solid #1a212d;
+      }
+
+      /* Section card — groups a header with its content in a bordered box,
+         used for Publications, Art, and Hiking Adventures. */
+      .section-box {
+        border: 1px solid #2a3341;
+        border-radius: 8px;
+        background-color: #0d1119;
+        padding: 1rem;
+        margin-bottom: 2rem;
+        overflow: hidden;
+      }
+
+      .section-box h2 {
+        margin: -1rem -1rem 1rem -1rem;
+        padding: 0.7rem 1.25rem;
+        font-family: 'Crimson Text', serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        text-transform: none;
+        color: #ffffff;
+        background-color: #131924;
+        border-bottom: 1px solid #232b38;
+        border-radius: 8px 8px 0 0;
+        display: block;
+      }
+
+      .section-box:last-child {
+        margin-bottom: 0;
+      }
+
+      h3 {
+        font-size: 1rem;
+        font-weight: 500;
+        color: #ffffff;
+        margin-bottom: 0.3rem;
+        line-height: 1.5;
+      }
+
+      /* Publication Styles — media + buttons on the left, text on the
+         right (vertically centered), abstract/bibtex full width below. */
+      .publication-item {
+        margin-bottom: 0.75rem;
+        padding: 1.1rem 1.25rem;
+        background-color: #131924;
+        border: 1px solid #232b38;
+        border-radius: 8px;
+        display: grid;
+        grid-template-columns: 360px minmax(0, 1fr);
+        column-gap: 2rem;
+        align-items: center;
+      }
+
+      .publication-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .publication-thumbnail {
+        min-width: 0;
+      }
+
+      .publication-thumbnail img,
+      .publication-thumbnail video {
+        width: 100%;
+        border-radius: 4px;
+        border: 1px solid #1a212d;
+        display: block;
+        margin-bottom: 0.5rem;
+      }
+
+      .publication-thumbnail .publication-links {
+        margin-top: 0.9rem;
+        justify-content: center;
+        column-gap: 0.4rem;
+      }
+
+      .publication-thumbnail .pub-btn {
+        padding: 0.35rem 0.6rem;
+      }
+
+      .publication-drops {
+        grid-column: 1 / -1;
+      }
+
+      .publication-content {
+        flex: 1;
+        min-width: 0;
+        color: #ffffff;
+      }
+
+      .publication-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: -0.005em;
+        color: #ffffff;
+        margin-bottom: 0.5rem;
+        line-height: 1.5;
+        overflow-wrap: break-word;
+        word-break: break-word;
+      }
+
+      .publication-title a {
+        color: #ffffff;
+        border-bottom: 1px solid transparent;
+      }
+
+      .publication-title a:hover {
+        color: var(--accent);
+        border-bottom: 1px solid var(--accent);
+      }
+
+      .publication-authors {
+        color: #ffffff;
+        font-size: 0.95rem;
+        margin-bottom: 0.4rem;
+      }
+
+      .publication-authors a {
+        color: #ffffff;
+      }
+
+      .publication-authors a:hover {
+        color: var(--accent);
+      }
+
+      .publication-authors .author-me {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .publication-venue {
+        color: #c9d1dd;
+        font-size: 0.9rem;
+        font-style: italic;
+        margin-bottom: 0.6rem;
+      }
+
+      .publication-tldr {
+        color: #dfe5ee;
+        font-weight: 400;
+        font-size: 0.92rem;
+        margin-bottom: 0.9rem;
+        line-height: 1.6;
+      }
+
+      .publication-tldr span.tldr-label {
+        color: #ffffff;
+        font-weight: 700;
+        margin-right: 0.35rem;
+      }
+
+      .publication-links {
+        font-size: 0.9rem;
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 0.6rem;
+        column-gap: 0.6rem;
+        overflow-x: visible;
+        overflow-y: visible;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      .publication-links::-webkit-scrollbar {
+        display: none;
+      }
+
+      .publication-links a {
+        color: #8d99ac;
+        margin-right: 0;
+      }
+
+      .publication-links a:hover {
+        color: var(--accent);
+      }
+
+      .publication-links a.pub-btn {
+        color: #0a0d13;
+      }
+
+      .publication-links a.pub-btn:hover {
+        color: #0a0d13;
+      }
+
+      /* Publication action buttons (project page / arXiv / abstract / bibtex) */
+      .pub-btn {
+        display: inline-flex;
+        align-items: center;
+        flex-shrink: 0;
+        background-color: #ffffff;
+        border: 1px solid #ffffff;
+        color: #0a0d13;
+        padding: 0.35rem 0.85rem;
+        border-radius: 4px;
+        font-size: 0.82rem;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        line-height: 1.4;
+        letter-spacing: normal;
+        appearance: none;
+        -webkit-appearance: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+      }
+
+      .pub-btn:hover {
+        color: #0a0d13;
+        border-color: var(--accent);
+        background-color: var(--accent);
+        text-decoration: none;
+      }
+
+      .pub-btn.active {
+        color: #0a0d13;
+        border-color: var(--accent);
+        background-color: var(--accent);
+      }
+
+      .pub-btn .fa-chevron-down {
+        margin-left: 0.4rem;
+        font-size: 0.7rem;
+        transition: transform 0.2s ease;
+      }
+
+      .pub-btn.active .fa-chevron-down {
+        transform: rotate(180deg);
+      }
+
+      /* Divider between groups of publications, e.g. "Undergraduate Research" */
+      .pub-divider {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin: 1.75rem 0 0;
+        font-family: 'Crimson Text', serif;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #ffffff;
+      }
+
+      .pub-divider::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background-color: #2a3341;
+      }
+
+      /* Themed group of related publications. Each group sets its own
+         colors via the variables below. */
+      .pub-group {
+        --group-border: #2f4a61;
+        --group-item-bg: #142333;
+        --group-label: #aed3ee;
+        margin-top: 1.25rem;
+      }
+
+      .pub-group:first-of-type {
+        margin-top: 0;
+      }
+
+      .pub-group--codesign {
+        --group-border: #3b4068;
+        --group-item-bg: #1a1d35;
+        --group-label: #c4c9f2;
+      }
+
+      .pub-group--control {
+        --group-border: #33465f;
+        --group-item-bg: #172131;
+        --group-label: #b9cde6;
+      }
+
+      /* Group label doubles as a colored break line: "LABEL ————". */
+      .pub-group-label {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        color: var(--group-label);
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin: 0 0 0.6rem;
+      }
+
+      .pub-group-label::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: linear-gradient(90deg, var(--group-label), transparent);
+        opacity: 0.6;
+      }
+
+      .pub-group .publication-item {
+        background-color: var(--group-item-bg);
+        border-color: var(--group-border);
+        border-left: 3px solid var(--group-label);
+      }
+
+      /* Dropdown panels (abstract / bibtex) */
+      .pub-dropdown {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+
+      .pub-dropdown-inner {
+        padding-top: 0.9rem;
+        color: #c9d1dd;
+        font-size: 0.92rem;
+        line-height: 1.7;
+      }
+
+      .pub-dropdown pre {
+        background-color: #0f141c;
+        border: 1px solid #222a37;
+        border-radius: 4px;
+        padding: 0.9rem 1rem;
+        overflow-x: auto;
+        font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+        font-size: 0.78rem;
+        color: #b8d9ff;
+        line-height: 1.5;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        #container {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        #intro-image {
+          max-width: 200px;
+          margin: 0 auto;
+        }
+
+        h1 {
+          font-size: 1.5rem;
+        }
+
+        .topbar-inner {
+          flex-direction: column;
+          gap: 0.3rem;
+          padding: 0.5rem 1rem;
+        }
+
+        .publication-item {
+          grid-template-columns: minmax(0, 1fr);
+          row-gap: 1rem;
+          padding: 0.9rem;
+        }
+
+        .section-box {
+          padding: 0.6rem;
+        }
+
+        .section-box h2 {
+          margin: -0.6rem -0.6rem 0.75rem -0.6rem;
+          padding: 0.65rem 1rem;
+        }
+
+
+        #main {
+          padding: 3rem 1.5rem;
+        }
+      }
+
+      /* Art grid */
+      #art-grid{
+        column-count: 3;
+        column-gap: 0.8rem;
+      }
+      #art-grid img{
+        width: 100%;
+        display: block;
+        margin-bottom: 0.8rem;
+        border-radius: 3px;
+        border: 1px solid #1a212d;
+        break-inside: avoid;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+      #art-grid a,
+      #art-grid a:hover{
+        display: block;
+        border-bottom: none;
+        break-inside: avoid;
+      }
+      #art-grid img:hover{
+        opacity: 0.85;
+        transform: scale(1.01);
+      }
+
+      #art-empty {
+        color: #7b879a;
+        font-size: 0.9rem;
+        font-style: italic;
+      }
+
+      @media (max-width: 768px) {
+      #art-grid{
+          column-count: 2;
+        }
+      }
+
+      @media (max-width: 480px) {
+      #art-grid{
+          column-count: 1;
+        }
+      }
+
+      /* Adventures Section */
+      #adventures-grid {
+        column-count: 3;
+        column-gap: 0.8rem;
+      }
+
+      #adventures-grid img {
+        width: 100%;
+        display: block;
+        margin-bottom: 0.8rem;
+        border-radius: 3px;
+        border: 1px solid #1a212d;
+        break-inside: avoid;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+
+      #adventures-grid img:hover {
+        opacity: 0.85;
+        transform: scale(1.01);
+      }
+
+      /* Travel map — visited countries in green. */
+      #travel-map {
+        position: relative;
+        margin: 0 0 1rem;
+        padding: 0.75rem;
+        background-color: #131924;
+        border: 1px solid #232b38;
+        border-radius: 8px;
+        box-shadow: var(--shadow-card);
+      }
+
+      #travel-map svg {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      #travel-map .country {
+        fill: #222b3a;
+        stroke: #0d1119;
+        stroke-width: 0.4;
+      }
+
+      #travel-map .country.visited,
+      #travel-map .visited-dot {
+        fill: #4cc38a;
+      }
+
+      #travel-map .country.visited:hover {
+        fill: #6fdca5;
+      }
+
+      #travel-map .visited-dot {
+        stroke: #0d1119;
+        stroke-width: 1;
+      }
+
+      /* Legend sits over the empty South Pacific, bottom-left of the map. */
+      #travel-map figcaption {
+        position: absolute;
+        left: 1rem;
+        bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.82rem;
+        color: #9ba6b7;
+      }
+
+      @media (max-width: 640px) {
+        #travel-map figcaption {
+          position: static;
+          margin-top: 0.4rem;
+        }
+      }
+
+      .map-swatch {
+        width: 0.8rem;
+        height: 0.8rem;
+        border-radius: 2px;
+        background-color: #4cc38a;
+      }
+
+      #adventures-empty {
+        color: #7b879a;
+        font-size: 0.9rem;
+        font-style: italic;
+      }
+
+      @media (max-width: 768px) {
+        #adventures-grid {
+          column-count: 2;
+        }
+      }
+
+      @media (max-width: 480px) {
+        #adventures-grid {
+          column-count: 1;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .topbar-links a {
+          font-size: 0.82rem;
+          padding: 0.3rem 0.5rem;
+        }
+      }
+
+      /* Card depth — layered drop shadows so cards lift off the page,
+         plus a gentle rise on hover for the publication and photo cards. */
+      :root {
+        --shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 2px 4px rgba(0, 0, 0, 0.5), 0 12px 32px rgba(0, 0, 0, 0.6);
+        --shadow-raised: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 4px 8px rgba(0, 0, 0, 0.55), 0 22px 44px rgba(0, 0, 0, 0.7);
+      }
+
+      .section-box,
+      .publication-item {
+        box-shadow: var(--shadow-card);
+      }
+
+      #intro-image img {
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5), 0 12px 32px rgba(0, 0, 0, 0.6);
+      }
+
+      .publication-item {
+        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      }
+
+      .publication-item:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-raised);
+        border-color: #3a475c;
+      }
+
+      .pub-group .publication-item:hover {
+        border-color: var(--group-label);
+        border-left-color: var(--group-label);
+      }
+      #art-grid img,
+      #adventures-grid img {
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      #art-grid img:hover,
+      #adventures-grid img:hover {
+        opacity: 1;
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-raised);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+      .publication-item:hover,
+      #art-grid img:hover,
+      #adventures-grid img:hover {
+          transform: none;
+        }
+      }
+
+      /* Smooth Scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Selection Color */
+      ::selection {
+        background-color: #2a3341;
+        color: #ffffff;
+      }
+    
+      /* Collapsible sections (Projects open by default; Art and Adventures start collapsed) */
+      .collapsible-header {
+        cursor: pointer;
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        user-select: none;
+        transition: background-color 0.2s ease;
+      }
+
+      .collapsible-header:hover,
+      .collapsible-header:focus-visible {
+        background-color: #18202d;
+        outline: none;
+      }
+
+      .collapsible-header .fa-chevron-down {
+        font-size: 0.9rem;
+        color: #7b879a;
+        transition: transform 0.25s ease;
+      }
+
+      .section-box.collapsed .collapsible-header .fa-chevron-down {
+        transform: rotate(-90deg);
+      }
+
+      .section-box.collapsed .collapsible-header {
+        margin-bottom: -1rem;
+        border-bottom: none;
+        border-radius: 8px;
+      }
+
+      .section-box.collapsed .collapsible-body {
+        display: none;
+      }
+
+      @media (max-width: 768px) {
+        .section-box.collapsed .collapsible-header {
+          margin-bottom: -0.6rem;
+        }
+      }
+    
+      /* Projects: even grid of cards, image on top, short description below */
+      #projects-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      #projects-grid .project-card {
+        flex: 0 0 calc((100% - 1rem) / 2);
+        min-width: 0;
+      }
+
+      .project-card,
+      .project-card:hover {
+        display: flex;
+        flex-direction: column;
+        background-color: #131924;
+        border: 1px solid #232b38;
+        border-radius: 8px;
+        overflow: hidden;
+        color: inherit;
+        text-decoration: none;
+        border-bottom: 1px solid #232b38;
+      }
+
+      .project-card {
+        box-shadow: var(--shadow-card);
+        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-raised);
+        border-color: #3a475c;
+      }
+
+      /* Whole image shown (no crop) over a blurred copy of itself, so nothing is cut off and there are no bars */
+      .project-media {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background-color: #0f141c;
+        border-bottom: 1px solid #232b38;
+      }
+
+      .project-media::before {
+        content: "";
+        position: absolute;
+        inset: -20px;
+        background-image: var(--bg);
+        background-size: cover;
+        background-position: center;
+        display: none;
+      }
+
+      .project-media.white { background-color: #ffffff; }
+
+      .project-media.cover img { object-fit: cover; }
+      .project-media img {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        transition: transform 0.35s ease;
+      }
+
+      .project-card:hover .project-media img { transform: scale(1.02); }
+
+      .project-body {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding: 0.85rem 1rem 0.9rem;
+      }
+
+      .project-tag {
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 0.25rem;
+      }
+
+      .project-title {
+        font-size: 1.02rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: #ffffff;
+        margin-bottom: 0.15rem;
+      }
+
+      .project-desc {
+        font-size: 0.86rem;
+        line-height: 1.45;
+        color: #9aa5b5;
+      }
+
+      .project-link {
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: #9aa5b5;
+        border: 1px solid #2a3341;
+        border-radius: 999px;
+        padding: 0.18rem 0.6rem;
+        white-space: nowrap;
+        transition: color 0.2s, border-color 0.2s;
+      }
+
+      .project-card:hover .project-link { color: var(--accent); border-color: var(--accent); }
+
+      @media (max-width: 768px) {
+        #projects-grid .project-card {
+          flex-basis: 100%;
+        }
+      }
+
+      @media (max-width: 480px) {
+        #projects-grid .project-card {
+          flex-basis: 100%;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .project-card:hover {
+          transform: none;
+        }
+      }
+
+      /* Light theme: follows the visitor's system setting (dark is the default above) */
+      :root { color-scheme: light dark; }
+      @media (prefers-color-scheme: light) {
+        html:not([data-theme="dark"]) {
+          --accent: #1f6fd1;
+          --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.06), 0 6px 18px rgba(16, 24, 40, 0.08);
+          --shadow-raised: 0 2px 4px rgba(16, 24, 40, 0.08), 0 14px 32px rgba(16, 24, 40, 0.14);
+        }
+        :where(html:not([data-theme="dark"])) body { background-color: #f6f7f9; color: #1b212c; }
+        :where(html:not([data-theme="dark"])) a { color: #4a5567; }
+        :where(html:not([data-theme="dark"])) a:hover { color: #0b0f16; border-bottom-color: #4a5567; }
+        :where(html:not([data-theme="dark"])) #topbar { background-color: rgba(246, 247, 249, 0.92); border-bottom-color: #dfe3ea; }
+        :where(html:not([data-theme="dark"])) .topbar-links a { color: #55606f; }
+        :where(html:not([data-theme="dark"])) .topbar-links a:hover, :where(html:not([data-theme="dark"])) .topbar-links a.active { color: #0b0f16; background-color: #e8ecf2; }
+        :where(html:not([data-theme="dark"])) h1, :where(html:not([data-theme="dark"])) h2, :where(html:not([data-theme="dark"])) h3, :where(html:not([data-theme="dark"])) .social-links a, :where(html:not([data-theme="dark"])) #intro-text p, :where(html:not([data-theme="dark"])) .publication-content, :where(html:not([data-theme="dark"])) .publication-title, :where(html:not([data-theme="dark"])) .publication-title a, :where(html:not([data-theme="dark"])) .publication-authors, :where(html:not([data-theme="dark"])) .publication-authors a, :where(html:not([data-theme="dark"])) .publication-tldr span.tldr-label, :where(html:not([data-theme="dark"])) .pub-divider, :where(html:not([data-theme="dark"])) .project-title { color: #11161f; }
+        :where(html:not([data-theme="dark"])) h2 { border-bottom-color: #e3e7ee; }
+        :where(html:not([data-theme="dark"])) #intro-text a { color: #11161f; border-bottom-color: #a9b3c2; }
+        :where(html:not([data-theme="dark"])) .section-box { background-color: #ffffff; border-color: #dfe3ea; }
+        :where(html:not([data-theme="dark"])) .section-box h2 { color: #11161f; background-color: #f1f4f8; border-bottom-color: #dfe3ea; }
+        :where(html:not([data-theme="dark"])) .publication-item { background-color: #f8fafc; border-color: #e1e6ed; }
+        :where(html:not([data-theme="dark"])) .publication-item:hover, :where(html:not([data-theme="dark"])) .project-card:hover { border-color: #b9c3d1; }
+        :where(html:not([data-theme="dark"])) .publication-thumbnail video, :where(html:not([data-theme="dark"])) #art-grid img, :where(html:not([data-theme="dark"])) #adventures-grid img { border-color: #e1e6ed; }
+        :where(html:not([data-theme="dark"])) .publication-venue, :where(html:not([data-theme="dark"])) .pub-dropdown-inner { color: #3d4757; }
+        :where(html:not([data-theme="dark"])) .publication-tldr { color: #2a3240; }
+        :where(html:not([data-theme="dark"])) .publication-links a { color: #4a5567; }
+        :where(html:not([data-theme="dark"])) .pub-btn, :where(html:not([data-theme="dark"])) .publication-links a.pub-btn { background-color: #1b212c; border-color: #1b212c; color: #ffffff; }
+        :where(html:not([data-theme="dark"])) .pub-btn:hover, :where(html:not([data-theme="dark"])) .pub-btn.active, :where(html:not([data-theme="dark"])) .publication-links a.pub-btn:hover { background-color: var(--accent); border-color: var(--accent); color: #ffffff; }
+        :where(html:not([data-theme="dark"])) .pub-divider::after { background-color: #dfe3ea; }
+        :where(html:not([data-theme="dark"])) .pub-group { --group-border: #c9dbec; --group-item-bg: #f2f7fc; --group-label: #2f6a9e; }
+        :where(html:not([data-theme="dark"])) .pub-group--codesign { --group-border: #d3d6f0; --group-item-bg: #f4f5fd; --group-label: #4a4fa3; }
+        :where(html:not([data-theme="dark"])) .pub-group--control { --group-border: #cfd9e6; --group-item-bg: #f3f6fa; --group-label: #3c5a80; }
+        :where(html:not([data-theme="dark"])) .pub-dropdown pre { background-color: #f1f4f8; border-color: #dfe3ea; color: #1c4f8a; }
+        :where(html:not([data-theme="dark"])) #art-empty, :where(html:not([data-theme="dark"])) #adventures-empty, :where(html:not([data-theme="dark"])) .collapsible-header .fa-chevron-down { color: #6b7686; }
+        :where(html:not([data-theme="dark"])) #travel-map { background-color: #f8fafc; border-color: #e1e6ed; }
+        :where(html:not([data-theme="dark"])) #travel-map .country { fill: #d9dee6; stroke: #ffffff; }
+        :where(html:not([data-theme="dark"])) #travel-map .country.visited { fill: #2e9e68; }
+        :where(html:not([data-theme="dark"])) #travel-map .visited-dot { fill: #2e9e68; stroke: #ffffff; }
+        :where(html:not([data-theme="dark"])) #travel-map .country.visited:hover { fill: #45b87f; }
+        :where(html:not([data-theme="dark"])) .map-swatch { background-color: #2e9e68; }
+        :where(html:not([data-theme="dark"])) #travel-map figcaption { color: #55606f; }
+        :where(html:not([data-theme="dark"])) #intro-image img { box-shadow: 0 2px 4px rgba(16, 24, 40, 0.08), 0 12px 28px rgba(16, 24, 40, 0.14); }
+        :where(html:not([data-theme="dark"])) #adventures-grid img { box-shadow: 0 2px 8px rgba(16, 24, 40, 0.12); }
+        :where(html:not([data-theme="dark"])) ::selection { background-color: #cfe0f5; color: #0b0f16; }
+        :where(html:not([data-theme="dark"])) .collapsible-header:focus-visible { background-color: #e8ecf2; }
+        :where(html:not([data-theme="dark"])) .project-card, :where(html:not([data-theme="dark"])) .project-card:hover { background-color: #ffffff; border-color: #dfe3ea; }
+        :where(html:not([data-theme="dark"])) .project-card:hover { border-color: #b9c3d1; }
+        :where(html:not([data-theme="dark"])) .project-media { border-bottom-color: #dfe3ea; }
+        :where(html:not([data-theme="dark"])) .project-media { background-color: #eef1f5; }
+        :where(html:not([data-theme="dark"])) .project-media.white { background-color: #ffffff; }
+        :where(html:not([data-theme="dark"])) .project-link { color: #55606f; border-color: #d5dbe4; }
+        :where(html:not([data-theme="dark"])) .project-desc { color: #55606f; }
+      }
+      html[data-theme="light"] {
+        --accent: #1f6fd1;
+        --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.06), 0 6px 18px rgba(16, 24, 40, 0.08);
+        --shadow-raised: 0 2px 4px rgba(16, 24, 40, 0.08), 0 14px 32px rgba(16, 24, 40, 0.14);
+      }
+      :where(html[data-theme="light"]) body { background-color: #f6f7f9; color: #1b212c; }
+      :where(html[data-theme="light"]) a { color: #4a5567; }
+      :where(html[data-theme="light"]) a:hover { color: #0b0f16; border-bottom-color: #4a5567; }
+      :where(html[data-theme="light"]) #topbar { background-color: rgba(246, 247, 249, 0.92); border-bottom-color: #dfe3ea; }
+      :where(html[data-theme="light"]) .topbar-links a { color: #55606f; }
+      :where(html[data-theme="light"]) .topbar-links a:hover, :where(html[data-theme="light"]) .topbar-links a.active { color: #0b0f16; background-color: #e8ecf2; }
+      :where(html[data-theme="light"]) h1, :where(html[data-theme="light"]) h2, :where(html[data-theme="light"]) h3, :where(html[data-theme="light"]) .social-links a, :where(html[data-theme="light"]) #intro-text p, :where(html[data-theme="light"]) .publication-content, :where(html[data-theme="light"]) .publication-title, :where(html[data-theme="light"]) .publication-title a, :where(html[data-theme="light"]) .publication-authors, :where(html[data-theme="light"]) .publication-authors a, :where(html[data-theme="light"]) .publication-tldr span.tldr-label, :where(html[data-theme="light"]) .pub-divider, :where(html[data-theme="light"]) .project-title { color: #11161f; }
+      :where(html[data-theme="light"]) h2 { border-bottom-color: #e3e7ee; }
+      :where(html[data-theme="light"]) #intro-text a { color: #11161f; border-bottom-color: #a9b3c2; }
+      :where(html[data-theme="light"]) .section-box { background-color: #ffffff; border-color: #dfe3ea; }
+      :where(html[data-theme="light"]) .section-box h2 { color: #11161f; background-color: #f1f4f8; border-bottom-color: #dfe3ea; }
+      :where(html[data-theme="light"]) .publication-item { background-color: #f8fafc; border-color: #e1e6ed; }
+      :where(html[data-theme="light"]) .publication-item:hover, :where(html[data-theme="light"]) .project-card:hover { border-color: #b9c3d1; }
+      :where(html[data-theme="light"]) .publication-thumbnail video, :where(html[data-theme="light"]) #art-grid img, :where(html[data-theme="light"]) #adventures-grid img { border-color: #e1e6ed; }
+      :where(html[data-theme="light"]) .publication-venue, :where(html[data-theme="light"]) .pub-dropdown-inner { color: #3d4757; }
+      :where(html[data-theme="light"]) .publication-tldr { color: #2a3240; }
+      :where(html[data-theme="light"]) .publication-links a { color: #4a5567; }
+      :where(html[data-theme="light"]) .pub-btn, :where(html[data-theme="light"]) .publication-links a.pub-btn { background-color: #1b212c; border-color: #1b212c; color: #ffffff; }
+      :where(html[data-theme="light"]) .pub-btn:hover, :where(html[data-theme="light"]) .pub-btn.active, :where(html[data-theme="light"]) .publication-links a.pub-btn:hover { background-color: var(--accent); border-color: var(--accent); color: #ffffff; }
+      :where(html[data-theme="light"]) .pub-divider::after { background-color: #dfe3ea; }
+      :where(html[data-theme="light"]) .pub-group { --group-border: #c9dbec; --group-item-bg: #f2f7fc; --group-label: #2f6a9e; }
+      :where(html[data-theme="light"]) .pub-group--codesign { --group-border: #d3d6f0; --group-item-bg: #f4f5fd; --group-label: #4a4fa3; }
+      :where(html[data-theme="light"]) .pub-group--control { --group-border: #cfd9e6; --group-item-bg: #f3f6fa; --group-label: #3c5a80; }
+      :where(html[data-theme="light"]) .pub-dropdown pre { background-color: #f1f4f8; border-color: #dfe3ea; color: #1c4f8a; }
+      :where(html[data-theme="light"]) #art-empty, :where(html[data-theme="light"]) #adventures-empty, :where(html[data-theme="light"]) .collapsible-header .fa-chevron-down { color: #6b7686; }
+      :where(html[data-theme="light"]) #travel-map { background-color: #f8fafc; border-color: #e1e6ed; }
+      :where(html[data-theme="light"]) #travel-map .country { fill: #d9dee6; stroke: #ffffff; }
+      :where(html[data-theme="light"]) #travel-map .country.visited { fill: #2e9e68; }
+      :where(html[data-theme="light"]) #travel-map .visited-dot { fill: #2e9e68; stroke: #ffffff; }
+      :where(html[data-theme="light"]) #travel-map .country.visited:hover { fill: #45b87f; }
+      :where(html[data-theme="light"]) .map-swatch { background-color: #2e9e68; }
+      :where(html[data-theme="light"]) #travel-map figcaption { color: #55606f; }
+      :where(html[data-theme="light"]) #intro-image img { box-shadow: 0 2px 4px rgba(16, 24, 40, 0.08), 0 12px 28px rgba(16, 24, 40, 0.14); }
+      :where(html[data-theme="light"]) #adventures-grid img { box-shadow: 0 2px 8px rgba(16, 24, 40, 0.12); }
+      :where(html[data-theme="light"]) ::selection { background-color: #cfe0f5; color: #0b0f16; }
+      :where(html[data-theme="light"]) .collapsible-header:focus-visible { background-color: #e8ecf2; }
+      :where(html[data-theme="light"]) .project-card, :where(html[data-theme="light"]) .project-card:hover { background-color: #ffffff; border-color: #dfe3ea; }
+      :where(html[data-theme="light"]) .project-card:hover { border-color: #b9c3d1; }
+      :where(html[data-theme="light"]) .project-media { border-bottom-color: #dfe3ea; }
+      :where(html[data-theme="light"]) .project-media { background-color: #eef1f5; }
+      :where(html[data-theme="light"]) .project-media.white { background-color: #ffffff; }
+      :where(html[data-theme="light"]) .project-link { color: #55606f; border-color: #d5dbe4; }
+      :where(html[data-theme="light"]) .project-desc { color: #55606f; }
+
+
+      /* ===== al-folio-style theme (preview) ===== */
+      :root {
+        --af-bg: #15181e; --af-text: #e6e8ec; --af-muted: #9aa1ad; --af-theme: #5cc8c2;
+        --af-divider: #2a2f38; --af-card: #1c2028; --accent: #5cc8c2;
+        --shadow-card: none; --shadow-raised: 0 6px 18px rgba(0,0,0,0.35);
+      }
+      @media (prefers-color-scheme: light) {
+        html:not([data-theme="dark"]) {
+          --af-bg: #f7f8fa; --af-text: #1d2129; --af-muted: #636b78; --af-theme: #0e7c80;
+          --af-divider: #e1e4ea; --af-card: #ffffff; --accent: #0e7c80;
+          --shadow-raised: 0 6px 18px rgba(0,0,0,0.08);
+        }
+      }
+      html[data-theme="light"] {
+        --af-bg: #f7f8fa; --af-text: #1d2129; --af-muted: #636b78; --af-theme: #0e7c80;
+        --af-divider: #e1e4ea; --af-card: #ffffff; --accent: #0e7c80;
+        --shadow-raised: 0 6px 18px rgba(0,0,0,0.08);
+      }
+
+      body { background-color: var(--af-bg); color: var(--af-text); font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; }
+      a, a:hover { border-bottom: none; }
+      #main { max-width: 1020px; }
+
+      /* nav: right-aligned links, no bar */
+      #topbar { background-color: var(--af-bg); border-bottom: 1px solid var(--af-divider); backdrop-filter: none; }
+      .topbar-name h1 { font-family: 'Roboto', sans-serif; font-weight: 300; font-size: 1.15rem; color: var(--af-text); }
+      .topbar-name h1 span { color: var(--af-text); }
+      .topbar-links a { color: var(--af-text); background: none !important; box-shadow: none !important; font-weight: 400; }
+      .topbar-links a:hover, .topbar-links a.active { color: var(--af-theme); }
+
+      /* header: big thin name, bio left, photo right */
+      .page-name { font-family: 'Roboto', sans-serif; font-weight: 300; font-size: 2.6rem; color: var(--af-text); margin: 0 0 0.2rem; line-height: 1.2; }
+      .page-sub { color: var(--af-muted); font-size: 0.95rem; margin-bottom: 1.1rem !important; }
+      #container { grid-template-columns: minmax(0, 1fr) 210px; gap: 2.5rem; align-items: start; margin-bottom: 2rem; }
+      #intro-image { order: 2; margin-top: 4.2rem; }
+      #header-content { order: 1; }
+      #intro-image img { border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+      .social-links a { color: var(--af-text); }
+      .social-links a:hover { color: var(--af-theme); }
+      #intro-text p { color: var(--af-text); font-size: 1rem; line-height: 1.65; margin-bottom: 0.9rem; }
+      #intro-text a, .publication-authors a, .publication-title a:hover { color: var(--af-theme); border-bottom: none; }
+      #intro-text a:hover { color: var(--af-theme); text-decoration: underline; border-bottom: none; }
+
+      /* sections: no boxes, thin large headings */
+      .section-box { background: none; border: none; box-shadow: none; padding: 0; margin-bottom: 2.5rem; border-radius: 0; overflow: visible; }
+      .section-box h2, h2 { font-family: 'Roboto', sans-serif; font-weight: 300; font-size: 1.9rem; color: var(--af-text); background: none; border-bottom: none; padding: 0 0 0.6rem; margin: 0 0 0.6rem; letter-spacing: 0; }
+      .collapsible-header:focus-visible { background: none; outline: 1px dashed var(--af-divider); }
+      .collapsible-header .fa-chevron-down { color: var(--af-muted); }
+      .pub-group-label { color: var(--af-muted); font-weight: 500; }
+      .pub-group-label::after { background: var(--af-divider); }
+      .pub-divider { color: var(--af-text); font-family: 'Roboto', sans-serif; font-weight: 300; }
+      .pub-divider::after { background-color: var(--af-divider); }
+
+      /* publications: thumbnail left, text right, no cards */
+      .publication-item, .pub-group .publication-item {
+        background-color: var(--af-card); border: 1px solid var(--af-divider); border-left: 3px solid var(--af-theme); border-radius: 6px;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        padding: 1.1rem 1.2rem; margin: 0 0 0.9rem; grid-template-columns: 340px minmax(0, 1fr); column-gap: 1.6rem; align-items: start;
+      }
+      .publication-item:hover, .pub-group .publication-item:hover { box-shadow: var(--shadow-raised); border-color: var(--af-divider); border-left-color: var(--af-theme); }
+      .publication-thumbnail video, .publication-thumbnail img { border: none; border-radius: 3px; }
+      .publication-content, .publication-title, .publication-title a, .publication-authors, .publication-tldr span.tldr-label { color: var(--af-text); }
+      .publication-title { font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 1rem; line-height: 1.4; margin-bottom: 0.15rem; }
+      .publication-authors { font-size: 0.9rem; }
+      .publication-authors .author-me { font-weight: 500; text-decoration: none; border-bottom: none; }
+      .publication-venue { color: var(--af-text); font-style: italic; font-size: 0.9rem; }
+      .publication-tldr { color: var(--af-muted); font-size: 0.88rem; }
+      .publication-thumbnail .publication-links { margin-top: 0.55rem; column-gap: 0.4rem; row-gap: 0.4rem; }
+      .pub-btn, .publication-links a.pub-btn {
+        background: none; color: var(--af-text); border: 1px solid var(--af-text); border-radius: 2px;
+        font-size: 0.68rem; font-weight: 400; text-transform: uppercase; letter-spacing: 0.02em; padding: 0.15rem 0.5rem; box-shadow: none;
+      }
+      .pub-btn:hover, .pub-btn.active, .publication-links a.pub-btn:hover { background: none; color: var(--af-theme); border-color: var(--af-theme); }
+      .pub-dropdown pre { background-color: var(--af-card); border-color: var(--af-divider); color: var(--af-text); }
+      .pub-dropdown-inner { color: var(--af-text); }
+
+      /* projects: flat cards */
+      .project-card, .project-card:hover { background-color: var(--af-card); border: 1px solid var(--af-divider); border-radius: 4px; box-shadow: none; }
+      .project-card:hover { box-shadow: var(--shadow-raised); }
+      .project-media { border-bottom: 1px solid var(--af-divider); }
+      .project-tag { color: var(--af-theme); }
+      .project-title { color: var(--af-text); font-family: 'Roboto', sans-serif; font-weight: 500; }
+      .project-desc { color: var(--af-muted); }
+      .project-link { color: var(--af-text); border-color: var(--af-text); border-radius: 2px; text-transform: uppercase; font-size: 0.66rem; }
+      .project-card:hover .project-link { color: var(--af-theme); border-color: var(--af-theme); }
+
+      /* art / adventures / map */
+      #art-grid img, #adventures-grid img { border-color: var(--af-divider); }
+      #travel-map { background-color: var(--af-card); border-color: var(--af-divider); box-shadow: none; }
+      #travel-map figcaption { color: var(--af-muted); }
+      ::selection { background-color: var(--af-theme); color: var(--af-bg); }
+
+
+      /* serif display font for titles */
+      .page-name, .section-box h2, h2, .pub-divider, .topbar-name h1, .topbar-name h1 span {
+        font-family: 'Source Serif 4', Georgia, serif;
+      }
+      .page-name { font-weight: 500; font-size: 2.7rem; letter-spacing: -0.01em; margin-bottom: 0.9rem; }
+      .section-box h2, h2 { font-weight: 500; font-size: 1.85rem; letter-spacing: -0.005em; }
+      .pub-divider { font-weight: 500; font-size: 1.3rem; }
+      .topbar-name h1, .topbar-name h1 span { font-weight: 500; font-size: 1.2rem; }
+
+      /* Beyond Research: tab bar */
+      .tabbar { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--af-divider); margin: 0.2rem 0 1.25rem; }
+      .tab {
+        appearance: none; background: none; border: none; cursor: pointer;
+        font: 500 0.95rem 'Roboto', sans-serif; color: var(--af-muted);
+        padding: 0.6rem 1rem 0.65rem; margin-bottom: -1px; border-bottom: 2px solid transparent;
+        display: inline-flex; align-items: center; gap: 0.5rem; transition: color 0.15s, border-color 0.15s;
+      }
+      .tab-icon { width: 1.55rem; height: 1.55rem; overflow: visible; transition: transform 0.2s ease; }
+      .tab:hover .tab-icon, .tab[aria-selected="true"] .tab-icon { transform: rotate(-8deg) scale(1.08); }
+      @media (prefers-reduced-motion: reduce) { .tab-icon { transition: none; } }
+      .tab:hover { color: var(--af-text); }
+      .tab[aria-selected="true"] { color: var(--af-theme); border-bottom-color: var(--af-theme); }
+      .tab:focus-visible { outline: 2px solid var(--af-theme); outline-offset: 2px; border-radius: 3px; }
+      .tabpanel { animation: tabfade 0.2s ease; }
+      @keyframes tabfade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { .tabpanel { animation: none; } }
+      @media (max-width: 480px) { .tab { padding: 0.55rem 0.6rem; font-size: 0.88rem; } }
+
+      /* profile social icons: larger */
+      .social-links { gap: 1.6rem; margin-top: 1.2rem; }
+      .social-links a { font-size: 1.9rem; }
+      .social-links a:hover { transform: translateY(-2px); }
+
+      /* clear section headers: full-width rule + accent bar, more space between sections */
+      .section-box { margin-top: 3.2rem; }
+      .section-box > h2 {
+        position: relative; font-size: 2.1rem; padding: 0 0 0.7rem; margin: 0 0 1.4rem;
+        border-bottom: 1px solid var(--af-divider);
+      }
+      .section-box > h2::after {
+        content: ""; position: absolute; left: 0; bottom: -2px; width: 56px; height: 3px;
+        border-radius: 2px; background: var(--af-theme);
+      }
+      .tab-icon { width: 1.8rem !important; height: 1.8rem !important; }
+
+      /* animated tab icons (same motion as the banner robot) */
+      .tab-icon .icon-bob { animation: robot-bob 2.6s ease-in-out infinite; transform-box: fill-box; }
+      .tab-icon .icon-hammer { animation: hammer-tap 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 85% 85%; }
+      .tab-icon .icon-brush { animation: brush-wiggle 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+      @keyframes hammer-tap { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-14deg); } 80% { transform: rotate(4deg); } }
+      @keyframes brush-wiggle { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(10deg); } }
+      .tab-emoji { font-size: 1.45rem; line-height: 1; display: inline-block; transition: transform 0.2s ease; }
+      .tab:hover .tab-emoji, .tab[aria-selected="true"] .tab-emoji { transform: rotate(-8deg) scale(1.08); }
+      @media (prefers-reduced-motion: reduce) { .tab-icon .icon-bob, .tab-icon .icon-hammer, .tab-icon .icon-brush { animation: none; } }
+
+      /* topic colours: side bar + subtitle match */
+      .pub-group--codesign { --topic: #5cc8c2; }   /* teal */
+      .pub-group--control  { --topic: #7fd49b; }   /* sea green */
+      .pub-group--marine   { --topic: #7aaef0; }   /* ocean blue */
+      @media (prefers-color-scheme: light) {
+        :where(html:not([data-theme="dark"])) .pub-group--codesign { --topic: #0e7c80; }
+        :where(html:not([data-theme="dark"])) .pub-group--control { --topic: #2e8a55; }
+        :where(html:not([data-theme="dark"])) .pub-group--marine { --topic: #2a62b0; }
+      }
+      :where(html[data-theme="light"]) .pub-group--codesign { --topic: #0e7c80; }
+      :where(html[data-theme="light"]) .pub-group--control { --topic: #2e8a55; }
+      :where(html[data-theme="light"]) .pub-group--marine { --topic: #2a62b0; }
+
+      .pub-group .publication-item, .pub-group .publication-item:hover { border-left: 4px solid var(--topic); }
+      .pub-group-label { color: var(--topic); font-weight: 700; letter-spacing: 0.1em; display: flex; align-items: center; gap: 0.55rem; }
+      .pub-group-label::after { background: linear-gradient(90deg, var(--topic), transparent 70%); opacity: 0.45; height: 1px; }
+
+      /* top bar: cleaner, frosted, accent underline on the active link */
+      #topbar {
+        background-color: color-mix(in srgb, var(--af-bg) 82%, transparent);
+        backdrop-filter: saturate(160%) blur(12px); -webkit-backdrop-filter: saturate(160%) blur(12px);
+        border-bottom: 1px solid var(--af-divider);
+      }
+      .topbar-inner { max-width: 1020px; padding: 0.7rem 2rem; }
+      .topbar-name, .topbar-name:hover { border-bottom: none; }
+      .topbar-name h1 { display: flex; align-items: center; gap: 0.5rem; margin: 0; }
+      .topbar-name h1, .topbar-name h1 span { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 1.3rem; letter-spacing: -0.01em; color: var(--af-text); }
+      .banner-robot { width: 1.9rem; height: 1.9rem; }
+      .topbar-links { gap: 0.4rem; }
+      .topbar-links a, .topbar-links a:hover, .topbar-links a.active {
+        position: relative; font-size: 0.92rem; font-weight: 500; letter-spacing: 0.01em;
+        padding: 0.4rem 0.75rem; border-radius: 0; border-bottom: none;
+      }
+      .topbar-links a { color: var(--af-muted); }
+      .topbar-links a:hover { color: var(--af-text); }
+      .topbar-links a.active { color: var(--af-text); }
+      .topbar-links a::after {
+        content: ""; position: absolute; left: 0.75rem; right: 0.75rem; bottom: -0.72rem; height: 2px;
+        border-radius: 2px; background: var(--af-theme); transform: scaleX(0); transition: transform 0.2s ease;
+      }
+      .topbar-links a.active::after { transform: scaleX(1); }
+      .topbar-links a:hover::after { transform: scaleX(0.6); }
+      @media (max-width: 640px) {
+        .topbar-inner { padding: 0.55rem 1rem; }
+        .topbar-links a, .topbar-links a:hover, .topbar-links a.active { padding: 0.35rem 0.45rem; font-size: 0.85rem; }
+        .topbar-links a::after { left: 0.45rem; right: 0.45rem; bottom: -0.57rem; }
+      }
+
+      /* authors: co-authors in muted plain text, my name emphasised */
+      .publication-authors, .publication-authors a { color: var(--af-muted); font-weight: 400; }
+      .publication-authors .author-me { color: var(--af-text); font-weight: 600; }
+
+      html[data-theme="light"] { color-scheme: light; }
+      html[data-theme="dark"] { color-scheme: dark; }
+      /* day / night toggle */
+      .topbar-inner > nav { margin-left: auto; }
+      #theme-toggle {
+        appearance: none; background: none; cursor: pointer; flex-shrink: 0;
+        width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1px solid var(--af-divider);
+        color: var(--af-text); display: inline-flex; align-items: center; justify-content: center;
+        font-size: 0.95rem; transition: color 0.2s, border-color 0.2s, transform 0.3s ease;
+      }
+      #theme-toggle:hover { color: var(--af-theme); border-color: var(--af-theme); transform: rotate(-18deg); }
+      #theme-toggle:focus-visible { outline: 2px solid var(--af-theme); outline-offset: 2px; }
+      #theme-toggle .fa-moon { display: none; }
+      #theme-toggle .fa-sun { display: inline-block; }
+      @media (prefers-color-scheme: light) {
+        html:not([data-theme="dark"]) #theme-toggle .fa-moon { display: inline-block; }
+        html:not([data-theme="dark"]) #theme-toggle .fa-sun { display: none; }
+      }
+      html[data-theme="light"] #theme-toggle .fa-moon { display: inline-block; }
+      html[data-theme="light"] #theme-toggle .fa-sun { display: none; }
+      @media (max-width: 768px) {
+        .topbar-inner { position: relative; }
+        .topbar-inner > nav { margin-left: 0; }
+        #theme-toggle { position: absolute; top: 0.55rem; right: 0.9rem; width: 1.95rem; height: 1.95rem; }
+      }
+      @media (max-width: 480px) {
+        .topbar-links { gap: 0; flex-wrap: nowrap; }
+        .topbar-links a, .topbar-links a:hover, .topbar-links a.active { padding: 0.3rem 0.42rem; font-size: 0.8rem; }
+        .topbar-links a::after { left: 0.42rem; right: 0.42rem; }
+      }
+
+      /* fonts: Playfair Display titles, Inter body */
+      body, .tab, .publication-title, .project-title, .topbar-links a, .pub-btn { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .page-name, .section-box h2, h2, .pub-divider, .topbar-name h1, .topbar-name h1 span { font-family: 'Playfair Display', Georgia, serif; }
+      .page-name { font-weight: 600; letter-spacing: -0.015em; }
+      .section-box > h2 { font-weight: 600; letter-spacing: -0.01em; }
+      .topbar-name h1, .topbar-name h1 span { font-weight: 600; }
+      .publication-title { font-weight: 600; letter-spacing: -0.005em; }
+      .pub-group { margin-top: 0; }
+
+      #beyond { scroll-margin-top: 4.5rem; }
+
+      /* top-bar "Misc" group */
+      .nav-group { position: relative; display: inline-flex; }
+      .nav-group-btn {
+        appearance: none; background: none; border: none; cursor: pointer; position: relative;
+        font: 500 0.92rem 'Inter', sans-serif; letter-spacing: 0.01em; color: var(--af-muted);
+        padding: 0.4rem 0.75rem; display: inline-flex; align-items: center; gap: 0.35rem;
+      }
+      .nav-group-btn i { font-size: 0.6rem; transition: transform 0.2s ease; }
+      .nav-group-btn:hover, .nav-group-btn.active, .nav-group.open .nav-group-btn { color: var(--af-text); }
+      .nav-group.open .nav-group-btn i { transform: rotate(180deg); }
+      .nav-group-btn::after {
+        content: ""; position: absolute; left: 0.75rem; right: 0.75rem; bottom: -0.72rem; height: 2px;
+        border-radius: 2px; background: var(--af-theme); transform: scaleX(0); transition: transform 0.2s ease;
+      }
+      .nav-group-btn.active::after { transform: scaleX(1); }
+      .nav-group-btn:focus-visible { outline: 2px solid var(--af-theme); outline-offset: 2px; border-radius: 4px; }
+      .nav-menu {
+        position: absolute; top: calc(100% + 0.55rem); right: 0; min-width: 10.5rem; z-index: 200;
+        background: var(--af-card); border: 1px solid var(--af-divider); border-radius: 8px;
+        box-shadow: 0 10px 28px rgba(0,0,0,0.18); padding: 0.35rem;
+        opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+      }
+      .nav-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -0.6rem; height: 0.6rem; }
+      .nav-group.open .nav-menu { opacity: 1; visibility: visible; transform: none; }
+      @media (hover: hover) { .nav-group:hover .nav-menu { opacity: 1; visibility: visible; transform: none; } .nav-group:hover .nav-group-btn i { transform: rotate(180deg); } }
+      .topbar-links .nav-menu a, .topbar-links .nav-menu a:hover, .topbar-links .nav-menu a.active {
+        display: flex; align-items: center; gap: 0.55rem; padding: 0.5rem 0.7rem; border-radius: 6px; font-size: 0.9rem;
+      }
+      .topbar-links .nav-menu a::after { display: none; }
+      .topbar-links .nav-menu a:hover { background: color-mix(in srgb, var(--af-theme) 10%, transparent) !important; color: var(--af-text); }
+      .topbar-links .nav-menu a.active { color: var(--af-theme); }
+      @media (max-width: 480px) {
+        .nav-group-btn { padding: 0.3rem 0.42rem; font-size: 0.8rem; }
+        .nav-group-btn::after { left: 0.42rem; right: 0.42rem; bottom: -0.57rem; }
+      }
+      .af-links { margin-top: 0.5rem; justify-content: flex-start; }
+      @media (max-width: 768px) {
+        #container { grid-template-columns: 1fr; }
+        #intro-image { order: 0; margin-top: 0; max-width: 220px; }
+        .publication-item, .pub-group .publication-item { grid-template-columns: 1fr; row-gap: 0.6rem; }
+      }
+    </style>
+  </head>
+
+  <body id="body">
+    <header id="topbar">
+      <div class="topbar-inner">
+        <a class="topbar-name" href="#about">
+        <h1>
+          <span>Kehlani Fay</span>
+          <svg class="banner-robot" viewBox="0 0 64 64" aria-hidden="true">
+            <g class="robot-bob">
+              <!-- white sticker border -->
+              <g fill="#e9eefc" stroke="#e9eefc" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+                <line x1="32" y1="18" x2="32" y2="8"/><circle cx="32" cy="7" r="4"/>
+                <rect x="4" y="29" width="8" height="13" rx="3"/><rect x="52" y="29" width="8" height="13" rx="3"/>
+                <rect x="9" y="17" width="46" height="40" rx="12"/>
+              </g>
+              <g class="robot-antenna">
+                <line x1="32" y1="18" x2="32" y2="8" stroke="#0c121b" stroke-width="3" stroke-linecap="round"/>
+                <circle class="robot-bulb" cx="32" cy="7" r="4" fill="#f4a3c4" stroke="#0c121b" stroke-width="2.5"/>
+              </g>
+              <rect x="4" y="29" width="8" height="13" rx="3" fill="#9fb0d6" stroke="#0c121b" stroke-width="2.5"/>
+              <rect x="52" y="29" width="8" height="13" rx="3" fill="#9fb0d6" stroke="#0c121b" stroke-width="2.5"/>
+              <rect x="9" y="17" width="46" height="40" rx="12" fill="#dfe6fb" stroke="#0c121b" stroke-width="3"/>
+              <path d="M11 44 v1 q0 10 10 10 h22 q10 0 10 -10 v-1 q-2 9 -11 9 h-20 q-9 0 -11 -9z" fill="#b6c3e6"/>
+              <rect x="15" y="23" width="34" height="25" rx="7" fill="#1b2638" stroke="#0c121b" stroke-width="2.5"/>
+              <g class="robot-eyes-open">
+                <rect class="robot-pill" x="22" y="30" width="6" height="9" rx="3" fill="#aee0ff"/>
+                <rect class="robot-pill" x="36" y="30" width="6" height="9" rx="3" fill="#aee0ff"/>
+              </g>
+              <g class="robot-eyes-happy" fill="none" stroke="#aee0ff" stroke-width="3" stroke-linecap="round">
+                <path d="M21 37 q4 -6 8 0"/><path d="M35 37 q4 -6 8 0"/>
+              </g>
+              <path d="M29 42.5 q3 2.4 6 0" fill="none" stroke="#aee0ff" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="19.5" cy="42.5" r="1.8" fill="#f4a3c4"/><circle cx="44.5" cy="42.5" r="1.8" fill="#f4a3c4"/>
+              <path d="M15 21 q2 -2 6 -2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </h1>
+        </a>
+        <nav class="topbar-links" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <div class="nav-group">
+            <button class="nav-group-btn" type="button" aria-haspopup="true" aria-expanded="false">Misc <i class="fas fa-chevron-down"></i></button>
+            <div class="nav-menu" role="menu">
+              <a href="#art" role="menuitem"><span aria-hidden="true">🎨</span> Art</a>
+              <a href="#adventures" role="menuitem"><span aria-hidden="true">🏔️</span> Adventures</a>
+            </div>
+          </div>
+        </nav>
+        <button id="theme-toggle" type="button" aria-label="Switch to night mode" title="Switch to night mode">
+          <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
+        </button>
+      </div>
+    </header>
+
+    <div id="main">
+      <section id="about">
+
+        <div id="container">
+          <div id="intro-image">
+            <img src="images/profile-color.jpg" alt="Kehlani Fay">
+            <div class="social-links">
+              <a href="https://scholar.google.com/citations?user=WYBxpRoAAAAJ&hl=en" target="_blank" aria-label="Google Scholar">
+                <i class="ai ai-google-scholar"></i>
+              </a>
+              <a href="https://github.com/An-Axolotl" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://x.com/Kehlani_Fay" target="_blank" aria-label="X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="mailto:kfay@ucsd.edu" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+          
+          <div id="header-content">
+            <h1 class="page-name">Kehlani Fay</h1>
+            
+            <div id="intro-text">
+              <p>
+              I am a Ph.D. student at UC San Diego, advised by <a href="https://xiaolonw.github.io/index.html" target="_blank">Xiaolong Wang</a> and <a href="https://bioinspired.eng.ucsd.edu/" target="_blank">Mike Tolley</a>. I am fortunate to be supported by the NSF Graduate Research Fellowship.
+              </p>
+
+              <p>
+              Prior to this, I was a research scholar with <a href="https://scholar.google.com/citations?hl=en&user=AEsPCAUAAAAJ" target="_blank">Deepak Pathak</a> at Carnegie Mellon University and an R&amp;D intern at Amazon Robotics. At Harvey Mudd College, I developed multi-robot planners for tracking sharks at <a href="https://www.lair.hmc.edu/" target="_blank">LAIR</a>.
+              </p>
+
+              <p>
+              My research focuses on robot co-design, building systems that evolve a robot's hardware and control to solve diverse tasks. I am broadly interested in design and computational design discovery.
+              </p>
+
+              <p>
+              Feel free to reach out for research collaborations or if you would like to chat :)
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-box" id="publications">
+      <h2>Publications</h2>
+      
+      <div class="pub-group pub-group--codesign">
+
+      <div class="publication-item">
+        <div class="publication-thumbnail">
+          <video playsinline="" muted="" autoplay="" loop="" preload="metadata" poster="images/l2d-poster.jpg">
+            <source src="images/l2d.mp4" type="video/mp4">
+          </video>
+          <div class="publication-links">
+            <a class="pub-btn" href="https://an-axolotl.github.io/Language-Co-Design/" target="_blank">Project Page</a>
+            <a class="pub-btn" href="https://arxiv.org/abs/2612.06259" target="_blank">arXiv</a>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'abstract-l2d')">Abstract <i class="fas fa-chevron-down"></i></button>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'bibtex-l2d')">BibTeX <i class="fas fa-chevron-down"></i></button>
+          </div>
+        </div>
+        <div class="publication-content">
+          <div class="publication-title">
+            <a href="https://an-axolotl.github.io/Language-Co-Design/">Language to Co-Design (L2D): Towards Self Evolving Robots</a>
+          </div>
+          <div class="publication-authors">
+            <span class="author-me">Kehlani Fay</span>, Michael T. Tolley, Sha Yi, Xiaolong Wang
+          </div>
+          <div class="publication-venue">
+            arXiv preprint, 2026
+          </div>
+          <div class="publication-tldr">
+            <span class="tldr-label">TL;DR:</span>Robot co-design from language: a training-free framework that turns a prompt and a stock robot into an optimized body, controller, and 3D-printable parts across arms, grippers, hands, quadrupeds, and humanoids, deployed on real hardware.
+          </div>
+        </div>
+        <div class="publication-drops">
+          <div class="pub-dropdown" id="abstract-l2d">
+            <div class="pub-dropdown-inner">
+              Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware.
+            </div>
+          </div>
+          <div class="pub-dropdown" id="bibtex-l2d">
+            <div class="pub-dropdown-inner">
+<pre>@misc{fay2026l2d,
+  title={Language to Co-Design (L2D): Towards Self Evolving Robots},
+  author={Fay, Kehlani and Tolley, Michael T. and Yi, Sha and Wang, Xiaolong},
+  year={2026},
+  eprint={2612.06259},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2612.06259}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item">
+        <div class="publication-thumbnail">
+          <video playsinline="" muted="" autoplay="" loop="" preload="metadata" poster="video-poster.jpg">
+            <source src="video.mp4" type="video/mp4">
+          </video>
+          <div class="publication-links">
+            <a class="pub-btn" href="https://an-axolotl.github.io/HouseofDextra/" target="_blank">Project Page</a>
+            <a class="pub-btn" href="https://arxiv.org/abs/2512.03743" target="_blank">arXiv</a>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'abstract-dextra')">Abstract <i class="fas fa-chevron-down"></i></button>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'bibtex-dextra')">BibTeX <i class="fas fa-chevron-down"></i></button>
+          </div>
+        </div>
+        <div class="publication-content">
+          <div class="publication-title">
+            <a href="https://an-axolotl.github.io/HouseofDextra/">House of Dextra: Cross-Embodied Co-Design for Dexterous Hands</a>
+          </div>
+          <div class="publication-authors">
+            <span class="author-me">Kehlani Fay</span>, Darin Anthony Djapri, Anya Zorin, James Clinton, Ali El Lahib, Hao Su, Michael T. Tolley, Sha Yi, Xiaolong Wang
+          </div>
+          <div class="publication-venue">
+            International Conference on Learning Representations (ICLR), 2026
+          </div>
+          <div class="publication-tldr">
+            <span class="tldr-label">TL;DR:</span>Robot hand co-design: design discovery and hardware&ndash;control co-design of dexterous robot hands via cross-embodiment learning, with zero-shot sim-to-real transfer.
+          </div>
+        </div>
+        <div class="publication-drops">
+          <div class="pub-dropdown" id="abstract-dextra">
+            <div class="pub-dropdown-inner">
+              Dexterous manipulation is limited by both control and design, without consensus as to what makes manipulators best for performing dexterous tasks. This raises a fundamental challenge: how should we design and control robot manipulators that are optimized for dexterity? We present a co-design framework that learns task-specific hand morphology and complementary dexterous control policies. The framework supports 1) an expansive morphology search space including joint, finger, and palm generation, 2) scalable evaluation across the wide design space via morphology-conditioned cross-embodied control, and 3) real-world fabrication with accessible components. We evaluate the approach across multiple dexterous tasks, including in-hand rotation with simulation and real deployment. Our framework enables an end-to-end pipeline that can design, train, fabricate, and deploy a new robotic hand in under 24 hours.
+            </div>
+          </div>
+          <div class="pub-dropdown" id="bibtex-dextra">
+            <div class="pub-dropdown-inner">
+<pre>@inproceedings{fay2026houseofdextra,
+  title={House of Dextra: Cross-Embodied Co-Design for Dexterous Hands},
+  author={Fay, Kehlani and Djapri, Darin Anthony and Zorin, Anya and Clinton, James and El Lahib, Ali and Su, Hao and Tolley, Michael T. and Yi, Sha and Wang, Xiaolong},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2026}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="pub-group pub-group--control">
+
+       <div class="publication-item">
+        <div class="publication-thumbnail">
+          <video id="catch-video" playsinline="" muted="" autoplay="" loop="" preload="metadata" poster="images/catch-poster.jpg">
+            <source src="images/catch.mp4" type="video/mp4">
+          </video>
+          <div class="publication-links">
+            <a class="pub-btn" href="https://arth-shukla.github.io/catch-it-all/" target="_blank">Project Page</a>
+            <a class="pub-btn" href="https://arxiv.org/abs/2610.39044" target="_blank">Paper</a>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'abstract-catch')">Abstract <i class="fas fa-chevron-down"></i></button>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'bibtex-catch')">BibTeX <i class="fas fa-chevron-down"></i></button>
+          </div>
+        </div>
+        <div class="publication-content">
+          <div class="publication-title">
+            Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand
+          </div>
+          <div class="publication-authors">
+            Arth Shukla*, <span class="author-me">Kehlani Fay*</span>, Patrick Liu, Darin Anthony Djapri, Alexiy Buynitsky, Nicklas Hansen
+          </div>
+          <div class="publication-venue">
+            Under review, 2026
+          </div>
+          <div class="publication-tldr">
+            <span class="tldr-label">TL;DR:</span>Generalizable egocentric catching, both underhand and overhand.
+          </div>
+        </div>
+        <div class="publication-drops">
+          <div class="pub-dropdown" id="abstract-catch">
+            <div class="pub-dropdown-inner">
+              Catching arbitrary objects requires generalization to novel projectiles and real-time adaptation to unpredictable contact dynamics under noisy visual observations. This paper presents Catch It All!, a sim-to-real catching framework for humanoid robots that generalizes and adapts to unseen objects with variable physical properties for underhand and overhand catches, using only one egocentric camera. We learn policies which generalize to unseen objects with varying geometry, deformability, elasticity, and physical properties. Effective grasps which adapt real-time to object poses and shapes are learned through careful grasp reward design. We provide safety-aware curricula which enable safe, high-frequency action execution near hardware limits, including wrist torque limits as low as 5 N·m. We validate our system by deploying zero-shot on a Unitree G1. With only one egocentric camera, Catch It All! successfully performs underhand and overhand catches on 9 unseen objects not seen during training, including low-rebound plushes, semi-deformable toys and chip bags, and rigid-elastic objects with high rebound on contact.
+            </div>
+          </div>
+          <div class="pub-dropdown" id="bibtex-catch">
+            <div class="pub-dropdown-inner">
+<pre>@misc{shukla2026catchitall,
+  title={Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand},
+  author={Shukla, Arth and Fay, Kehlani and Liu, Patrick and Djapri, Darin and Buynitsky, Alexiy and Hansen, Nicklas},
+  year={2026},
+  note={Pre-print, under review}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item">
+      <div class="publication-thumbnail">
+        <video playsinline="" muted="" autoplay="" loop="" preload="metadata" poster="images/loco-scale-poster.jpg">
+            <source src="images/loco-scale.mp4" type="video/mp4">
+        </video>
+          <div class="publication-links">
+            <a class="pub-btn" href="https://embodiment-scaling-laws.github.io/" target="_blank">Project Page</a>
+            <a class="pub-btn" href="https://arxiv.org/abs/2505.05753" target="_blank">arXiv</a>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'abstract-scaling')">Abstract <i class="fas fa-chevron-down"></i></button>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'bibtex-scaling')">BibTeX <i class="fas fa-chevron-down"></i></button>
+          </div>
+        </div>
+        <div class="publication-content">
+          <div class="publication-title">
+            <a href="https://arxiv.org/abs/2505.05753">Towards Embodiment Scaling Laws in Robot Locomotion</a>
+          </div>
+          <div class="publication-authors">
+            Bo Ai, Liu Dai, Nico Bohlinger, Dichen Li, Tongzhou Mu, Zhanxin Wu, <span class="author-me">Kehlani Fay</span>, Henrik I. Christensen, Jan Peters, Hao Su
+          </div>
+          <div class="publication-venue">
+            Conference on Robot Learning (CoRL), 2025
+          </div>
+          <div class="publication-tldr">
+            <span class="tldr-label">TL;DR:</span>Understanding how cross-embodiment scales with locomotion.
+          </div>
+        </div>
+        <div class="publication-drops">
+          <div class="pub-dropdown" id="abstract-scaling">
+            <div class="pub-dropdown-inner">
+              Cross-embodiment generalization underpins the vision of building generalist embodied agents for any robot, yet its enabling factors remain poorly understood. We investigate embodiment scaling laws, the hypothesis that increasing the number of training embodiments improves generalization to unseen ones, using robot locomotion as a test bed. We procedurally generate ~1,000 embodiments with topological, geometric, and joint-level kinematic variations, and train policies on random subsets. We observe positive scaling trends supporting the hypothesis, and find that embodiment scaling enables substantially broader generalization than data scaling on fixed embodiments. Our best policy, trained on the full dataset, transfers zero-shot to novel embodiments in simulation and the real world, including the Unitree Go2 and H1. These results represent a step toward general embodied intelligence, with relevance to adaptive control for configurable robots, morphology co-design, and beyond.
+            </div>
+          </div>
+          <div class="pub-dropdown" id="bibtex-scaling">
+            <div class="pub-dropdown-inner">
+<pre>@inproceedings{ai2025embodiment,
+  title={Towards Embodiment Scaling Laws in Robot Locomotion},
+  author={Ai, Bo and Dai, Liu and Bohlinger, Nico and Li, Dichen and Mu, Tongzhou and Wu, Zhanxin and Fay, Kehlani and Christensen, Henrik I. and Peters, Jan and Su, Hao},
+  booktitle={Conference on Robot Learning (CoRL)},
+  year={2025}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="pub-group pub-group--marine">
+
+      <div class="publication-item">
+        <div class="publication-thumbnail">
+          <img src="images/auv-rxlive.jpg" alt="Iver AUV with Rx-Live hydrophone receiver during a field deployment">
+          <video playsinline="" muted="" autoplay="" loop="" preload="metadata" poster="images/particle-poster.jpg">
+            <source src="images/particle.mp4" type="video/mp4">
+          </video>
+          <div class="publication-links">
+            <a class="pub-btn" href="https://arxiv.org/abs/2606.22335" target="_blank">arXiv</a>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'abstract-auv')">Abstract <i class="fas fa-chevron-down"></i></button>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'bibtex-auv')">BibTeX <i class="fas fa-chevron-down"></i></button>
+          </div>
+        </div>
+        <div class="publication-content">
+          <div class="publication-title">
+            <a href="https://arxiv.org/abs/2606.22335">Multi-AUV Marine Life Tracking with Single Hydrophone Payloads via a Hidden Markov Model Equipped Particle Filter</a>
+          </div>
+          <div class="publication-authors">
+            Christopher Herrera, <span class="author-me">Kehlani Fay</span>, Christopher Clark, Alberto Soto, Christopher G Lowe, Mario Espinoza
+          </div>
+          <div class="publication-venue">
+            IEEE Journal of Oceanic Engineering (JOE), 2027
+          </div>
+          <div class="publication-tldr">
+            <span class="tldr-label">TL;DR:</span>Tracking sharks with multiple AUVs, each carrying just one hydrophone, using an HMM-based particle filter to fuse their measurements.
+          </div>
+        </div>
+        <div class="publication-drops">
+          <div class="pub-dropdown" id="abstract-auv">
+            <div class="pub-dropdown-inner">
+              Researchers tag and track marine animals to study migration patterns, human impacts on behavior, and behavioral shifts due to climate change. Accurate data collection often requires tagging individual animals to collect spatio-temporal state estimates of the animal's geo-position and depth. Acoustic transmitters are prominent due to their continuous communication without requiring retrieval or surfacing to collect data. These transmitters emit underwater acoustic pulses which can be detected by hydrophones. However, the frequent movement of aquatic animals results in high data loss when the animal moves out of the detection range of a stationary hydrophone. Autonomous underwater vehicle (AUV) systems offer a solution for localizing transmitters with higher resolution over longer periods of time. Such systems previously deployed have often required multiple hydrophones mounted on a large frame carried by the AUV, increasing drag and limiting speed. This work provides an alternative by equipping multiple AUVs with a single compact hydrophone payload. A particle filter algorithm equipped with a hidden Markov model (HMM) behavioral motion model fuses measurements from multiple AUVs to estimate the transmitter's position. Real-world data shows a root mean square error (RMSE) of approximately 10 meters for short-term deployments, and a larger simulated dataset shows an RMSE of approximately 15 meters for longer deployments over a larger area. The HMM fit to historical animal movement data outperforms a generic velocity motion model, and both outperform a baseline random walk motion model.
+            </div>
+          </div>
+          <div class="pub-dropdown" id="bibtex-auv">
+            <div class="pub-dropdown-inner">
+<pre>@article{herrera2026multiauv,
+  title={Multi-AUV Marine Life Tracking with Single Hydrophone Payloads via a Hidden Markov Model Equipped Particle Filter},
+  author={Herrera, Christopher and Fay, Kehlani and Clark, Christopher and Soto, Alberto and Lowe, Christopher G. and Espinoza, Mario},
+  journal={IEEE Journal of Oceanic Engineering},
+  year={2027}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="publication-item">
+        <div class="publication-thumbnail">
+          <img src="images/robotplat.gif" alt="Robot platform">
+          <div class="publication-links">
+            <a class="pub-btn" href="https://doi.org/10.1145/3555776.3577749" target="_blank">Paper (ACM)</a>
+            <a class="pub-btn" href="https://docs.google.com/presentation/d/1T-2BDdvBwcgFfQvNIiSkEVgcK2PtoIZC/edit?usp=sharing&ouid=114461033462074451636&rtpof=true&sd=true" target="_blank">Slides</a>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'abstract-expansive')">Abstract <i class="fas fa-chevron-down"></i></button>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'bibtex-expansive')">BibTeX <i class="fas fa-chevron-down"></i></button>
+          </div>
+        </div>
+        <div class="publication-content">
+          <div class="publication-title">
+            <a href="https://doi.org/10.1145/3555776.3577749">Multi-Robot Expansive Planning and Trajectory Evaluation for Tracking and Localization of Marine Life</a>
+          </div>
+          <div class="publication-authors">
+            <span class="author-me">Kehlani Fay</span>, Michael Giordano, Alberto Soto, Christopher Clark, Emily Spurgeon, James Anderson, Christopher Lowe
+          </div>
+          <div class="publication-venue">
+            ACM/SIGAPP Symposium on Applied Computing (SAC), 2023
+          </div>
+          <div class="publication-tldr">
+            <span class="tldr-label">TL;DR:</span>Multi-robot motion planning for AUV swarms that plan trajectories around predicted shark movement, not just current position.
+          </div>
+        </div>
+        <div class="publication-drops">
+          <div class="pub-dropdown" id="abstract-expansive">
+            <div class="pub-dropdown-inner">
+              Traditional techniques for marine life tracking use stationary receivers that detect and obtain measurements from tagged animals. Recently, such static systems have been replaced by multiple mobile robots, e.g., autonomous underwater vehicles (AUVs), equipped with omni-directional hydrophones that can accurately localize marine life. In this paper, the application of homogeneous multi-AUV systems to track and localize marine life is used as a motivating example to develop new MRMP (Multi-Robot Motion Planning) algorithms. These algorithms generate trajectories that maximize a new fitness function that incorporates 1) probabilistic motion models generated from historical data of live sharks, and 2) ideal AUV formations for observing a shark from multiple sensor vantage points. The two expansive RRT variants, named Independent State Expansion (ISE) planning and Joint State Expansion (JSE) planning, differ in how new samples are randomly generated during the algorithm's random search. The fitness function was developed to quantify how accurately the positioning of AUVs would trilaterate the target animal. Through simulation, it was found that the Joint planner was 70% faster with respect to run time than the Independent planner, while both could produce similar mean fitness function values. The fitness for these variants was also measured for simulations where different target motion models were used when calculating the fitness function, highlighting the improved performance when using actual target motion models.
+            </div>
+          </div>
+          <div class="pub-dropdown" id="bibtex-expansive">
+            <div class="pub-dropdown-inner">
+<pre>@inproceedings{fay2023multirobot,
+  title={Multi-Robot Expansive Planning and Trajectory Evaluation for Tracking and Localization of Marine Life},
+  author={Fay, Kehlani A. and Giordano, Michael and Soto, Alberto and Clark, Christopher M. and Spurgeon, Emily and Anderson, James and Lowe, Christopher G.},
+  booktitle={Proceedings of the 38th ACM/SIGAPP Symposium on Applied Computing},
+  series={SAC '23},
+  pages={808--815},
+  year={2023},
+  publisher={ACM},
+  doi={10.1145/3555776.3577749}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+      <!-- /pub-group -->
+
+      </section>
+      <!-- /Publications section-box -->
+
+      <section class="section-box" id="beyond">
+      <h2>Beyond Research</h2>
+      <div class="tabbar" role="tablist" aria-label="Beyond research">
+        <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="true"><span class="tab-emoji" aria-hidden="true">🛠️</span>Projects</button>
+        <button class="tab" role="tab" id="tab-art" aria-controls="art" aria-selected="false" tabindex="-1"><span class="tab-emoji" aria-hidden="true">🎨</span>Art</button>
+        <button class="tab" role="tab" id="tab-adventures" aria-controls="adventures" aria-selected="false" tabindex="-1"><span class="tab-emoji" aria-hidden="true">🏔️</span>Adventures</button>
+      </div>
+
+      <div class="tabpanel" id="projects" role="tabpanel" aria-labelledby="tab-projects">
+      <div id="projects-grid"></div>
+      </div>
+
+      <div class="tabpanel" id="art" role="tabpanel" aria-labelledby="tab-art" hidden>
+      <div id="art-grid"></div>
+      <p id="art-empty" style="display:none;">No art found yet.</p>
+      </div>
+
+      <div class="tabpanel" id="adventures" role="tabpanel" aria-labelledby="tab-adventures" hidden>
+      <figure id="travel-map">
+        <svg viewBox="0 0 960 470" role="img" aria-label="World map highlighting countries visited"></svg>
+        <figcaption><span class="map-swatch"></span>Slowly exploring a very big world</figcaption>
+      </figure>
+
+      <div id="adventures-grid"></div>
+      <p id="adventures-empty" style="display:none;">No adventure photos found yet.</p>
+      </div>
+      </section>
+    </div>
+
+    <script>
+      // Generic dropdown toggler for the Abstract / BibTeX buttons on each
+      // publication. Animates open/closed using max-height, then releases
+      // the cap to "none" once fully open so the box always fits the full
+      // content, however long the abstract or bibtex block is.
+      function toggleDropdown(button, id) {
+        const panel = document.getElementById(id);
+        if (!panel) return;
+
+        const isOpen = panel.classList.contains('open');
+
+        if (isOpen) {
+          // Closing: make sure we're animating from a real pixel height
+          // (not "none"), then collapse to 0 on the next frame.
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+          panel.classList.remove('open');
+          button.classList.remove('active');
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              panel.style.maxHeight = '0px';
+            });
+          });
+        } else {
+          panel.classList.add('open');
+          button.classList.add('active');
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+
+          const releaseCap = (e) => {
+            if (e.propertyName === 'max-height' && panel.classList.contains('open')) {
+              panel.style.maxHeight = 'none';
+            }
+            panel.removeEventListener('transitionend', releaseCap);
+          };
+          panel.addEventListener('transitionend', releaseCap);
+        }
+      }
+
+      // Keep open dropdowns sized correctly if the window is resized
+      // (e.g. text reflows to more/fewer lines on mobile rotation).
+      window.addEventListener('resize', () => {
+        document.querySelectorAll('.pub-dropdown.open').forEach(panel => {
+          panel.style.maxHeight = 'none';
+        });
+      });
+    </script>
+
+    <script>
+      // Highlight the top-bar link for the section currently in view.
+      // Projects / Art / Adventures are tabs inside #beyond: they share its position,
+      // and the link for the open tab is the one highlighted.
+      const navLinks = document.querySelectorAll('.topbar-links a');
+      const tabs = [...document.querySelectorAll('.tab')];
+      const beyond = document.getElementById('beyond');
+      const isTab = id => tabs.some(t => t.getAttribute('aria-controls') === id);
+      const anchorOf = a => { const id = a.getAttribute('href').slice(1); return isTab(id) ? beyond : document.getElementById(id); };
+
+      function currentTab() { return tabs.find(t => t.getAttribute('aria-selected') === 'true').getAttribute('aria-controls'); }
+
+      function updateActiveLink() {
+        const offset = document.getElementById('topbar').offsetHeight + 24;
+        let current = anchorOf(navLinks[0]);
+        [...new Set([...navLinks].map(anchorOf))].forEach(sec => {
+          if (sec.getBoundingClientRect().top - offset <= 0) current = sec;
+        });
+        if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) current = beyond;
+        const id = current === beyond ? currentTab() : current.id;
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+        const g = document.querySelector('.nav-group');
+        if (g) g.querySelector('.nav-group-btn').classList.toggle('active', !!g.querySelector('.nav-menu a.active'));
+      }
+
+      function selectTab(id, focus) {
+        tabs.forEach(t => {
+          const on = t.getAttribute('aria-controls') === id;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+          if (on && focus) t.focus();
+        });
+        updateActiveLink();
+      }
+
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => { selectTab(t.getAttribute('aria-controls')); history.replaceState(null, '', '#' + t.getAttribute('aria-controls')); });
+        t.addEventListener('keydown', e => {
+          const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) { e.preventDefault(); selectTab(tabs[(i + d + tabs.length) % tabs.length].getAttribute('aria-controls'), true); }
+        });
+      });
+
+      function openTarget(hash, scroll) {
+        const id = hash && hash.length > 1 ? hash.slice(1) : '';
+        if (!isTab(id)) return false;
+        selectTab(id);
+        if (scroll) beyond.scrollIntoView({ behavior: 'smooth' });
+        return true;
+      }
+
+      navLinks.forEach(a => a.addEventListener('click', e => {
+        if (openTarget(a.getAttribute('href'), true)) { e.preventDefault(); history.replaceState(null, '', a.getAttribute('href')); }
+      }));
+      window.addEventListener('hashchange', () => openTarget(location.hash, true));
+      // Direct link (e.g. /#art): pick the tab, then keep #beyond pinned while videos/images
+      // above it finish sizing (up to 4 s), unless the visitor starts scrolling themselves.
+      if (openTarget(location.hash, false)) {
+        const pin = () => {
+          const y = beyond.getBoundingClientRect().top + window.scrollY - document.getElementById('topbar').offsetHeight - 12;
+          window.scrollTo({ top: Math.max(0, y), behavior: 'instant' });
+        };
+        const ro = new ResizeObserver(pin);
+        const stop = () => { ro.disconnect(); ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev => removeEventListener(ev, stop)); };
+        ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev => addEventListener(ev, stop, { passive: true }));
+        ro.observe(document.body); pin();
+        addEventListener('load', () => { pin(); setTimeout(stop, 4000); });
+      }
+
+      window.addEventListener('scroll', updateActiveLink, { passive: true });
+      window.addEventListener('resize', updateActiveLink);
+      updateActiveLink();
+    </script>
+
+    <script>
+      // To add an image: drop the file into the art/ folder, then add its
+      // filename to projectImages (Projects) or artImages (Art).
+      // Projects: one card each. fit: 'contain' shows the whole image on white (CAD renders).
+      const projects = [
+        { img: "alfie_ip.png", fit: "cover", tag: "Underwater Robotics", title: "MuddSub", url: "https://www.muddsub.org/", desc: "RoboSub AUV team" },
+        { img: "crush_clean.jpg", fit: "contain", tag: "Mechanical Design", title: "Crush AUV", url: "https://github.com/An-Axolotl/underwater-robot-cad", desc: "Stereo-vision AUV design" },
+        { img: "MuddMap.png", fit: "cover", tag: "Perception", title: "Visual SLAM", url: "https://www.muddsub.org/", desc: "3D point-cloud map" },
+        { img: "rocket_build_launch.gif", fit: "cover", tag: "Aerospace", title: "Level 1 Rocket", url: "https://github.com/An-Axolotl/rocket-level-1", desc: "Build and 3,000+ ft flight" },
+        { img: "catch_real_sim.gif", fit: "cover", tag: "Robot Learning", title: "Catching Arm", url: "https://github.com/An-Axolotl/catching-everything-everywhere-robot-arm", desc: "Sim-to-real RL catching" },
+        { img: "scara_outdoor.jpg", fit: "cover", tag: "Mechatronics", title: "SCARA Arm", url: "https://github.com/An-Axolotl/scara-arm", desc: "3D-printed 4-axis arm" },
+        { img: "tactile_hand.jpg", fit: "cover", tag: "Tactile Sensing", title: "Tactile Hand", url: "https://github.com/An-Axolotl/tactile-dextra-hand", desc: "Fingertip touch sensing" },
+        { img: "legged_tactile.gif", fit: "cover", tag: "Robot Learning", title: "Legged Tactile", url: "https://github.com/An-Axolotl/legged-tactile", desc: "Touch-sensing feet" }
+      ];
+
+      function buildProjects() {
+        const grid = document.getElementById('projects-grid');
+        projects.forEach(p => {
+          const card = document.createElement('a');
+          card.className = 'project-card';
+          card.href = p.url;
+          card.target = '_blank';
+          card.rel = 'noopener';
+          const img = document.createElement('img');
+          img.src = 'art/' + p.img;
+          img.alt = p.title;
+          img.loading = 'lazy';
+          const media = document.createElement('div');
+          media.className = 'project-media' + (p.fit === 'contain' ? ' white' : '') + (p.fit === 'cover' ? ' cover' : '');
+          media.style.setProperty('--bg', `url("art/${p.img}")`);
+          if (p.pos) img.style.objectPosition = p.pos;
+          media.appendChild(img);
+          const body = document.createElement('div');
+          body.className = 'project-body';
+          const t = document.createElement('div');
+          t.className = 'project-title';
+          t.textContent = p.title;
+          const d = document.createElement('div');
+          d.className = 'project-desc';
+          d.textContent = p.desc;
+          const text = document.createElement('div');
+          const tag = document.createElement('div');
+          tag.className = 'project-tag';
+          tag.textContent = p.tag;
+          text.append(tag, t, d);
+          const gh = p.url.includes('github.com');
+          const link = document.createElement('span');
+          link.className = 'project-link';
+          link.innerHTML = gh ? '<i class="fab fa-github"></i> Code' : '<i class="fas fa-globe"></i> Website';
+          body.append(text, link);
+          card.append(media, body);
+          grid.appendChild(card);
+        });
+      }
+
+      const artImages = [
+        "transformations.png",
+        "cubist.png",
+        "fall.jpeg",
+        "stars.jpg",
+        "bus.png",
+        "bowl.png",
+        "lavalamps.png",
+        "truck.jpeg",
+        "wood.png",
+        "dynamics.png",
+        "naut.png",
+        "lampprint.png",
+        "street.jpeg"
+      ];
+
+      // Art images that open a page when clicked. Each entry is [url, hover title].
+      const imageLinks = {};
+
+      function buildGrid(gridId, images, emptyId) {
+        const grid = document.getElementById(gridId);
+        if (!images.length) {
+          if (emptyId) document.getElementById(emptyId).style.display = 'block';
+          return;
+        }
+        images.forEach(filename => {
+          const img = document.createElement('img');
+          img.src = 'art/' + filename;
+          img.alt = imageLinks[filename] ? imageLinks[filename][1]
+            : filename.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
+          img.loading = 'lazy';
+          if (imageLinks[filename]) {
+            const link = document.createElement('a');
+            link.href = imageLinks[filename][0];
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.title = imageLinks[filename][1];
+            link.appendChild(img);
+            grid.appendChild(link);
+          } else {
+            grid.appendChild(img);
+          }
+        });
+      }
+
+      buildProjects();
+      buildGrid('art-grid', artImages, 'art-empty');
+    </script>
+
+    <script>
+      // Adventures collage.
+      // Static HTML can't read a folder's contents on its own, so this tries
+      // an "adventures/manifest.json" file first (a JSON array of filenames,
+      // e.g. ["hike1.jpg","summit.png"]) so you only ever have to touch the
+      // manifest, not this file. If no manifest is found, it falls back to
+      // the hardcoded list below — edit that list by hand if you'd rather
+      // not maintain a manifest.json.
+      const fallbackAdventureImages = [
+        "big_sur.jpg",
+        "catalina.jpg",
+        "channel_islands.jpg",
+        "death_valley.jpg",
+        "eagle.jpg",
+        "glacier.jpg",
+        "glacier2.jpg",
+        "hike_montana.jpg",
+        "mojave2.jpg",
+        "mojave.jpg",
+        "lassen.jpg",
+        "lassen_0.png",
+        "moon_from_JTree.jpg",
+        "JTreeRocks.jpg",
+        "SB_hike.jpg",
+        "gc.jpg",
+        "yosemite.jpg",
+        "SD.jpg",
+        "sequoia.jpg",
+        "starry_np.jpg",
+        "tahoe_snow.jpg",
+        "torrey_pines.jpg",
+        "waterfall.jpg"
+      ];
+
+      const adventuresGrid = document.getElementById('adventures-grid');
+      const adventuresEmpty = document.getElementById('adventures-empty');
+
+      function renderAdventures(filenames) {
+        if (!filenames || !filenames.length) {
+          adventuresEmpty.style.display = 'block';
+          return;
+        }
+        adventuresEmpty.style.display = 'none';
+        adventuresGrid.innerHTML = '';
+        filenames.forEach(filename => {
+          const img = document.createElement('img');
+          img.src = 'adventures/' + filename;
+          img.alt = filename.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
+          img.loading = 'lazy';
+          adventuresGrid.appendChild(img);
+        });
+      }
+
+      fetch('adventures/manifest.json')
+        .then(res => {
+          if (!res.ok) throw new Error('no manifest');
+          return res.json();
+        })
+        .then(filenames => renderAdventures(filenames))
+        .catch(() => renderAdventures(fallbackAdventureImages));
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+    <script>
+      // Travel map. To add a country, add its name as spelled in the
+      // world-atlas data (e.g. "Dominican Rep.") to visitedCountries. Places
+      // too small to see at this scale also get a dot in smallPlaces.
+      const visitedCountries = [
+        'United States of America', 'Canada', 'Singapore', 'Thailand', 'Malaysia',
+        'Aruba', 'Curaçao', 'Dominican Rep.', 'Brazil', 'El Salvador', 'Estonia',
+        'Mexico', 'Egypt', 'British Virgin Is.'
+      ];
+
+      const smallPlaces = [
+        { name: 'Singapore', coords: [103.82, 1.35] },
+        { name: 'Aruba', coords: [-69.97, 12.52] },
+        { name: 'Bonaire', coords: [-68.26, 12.15] },
+        { name: 'Curaçao', coords: [-68.99, 12.17] },
+        { name: 'British Virgin Islands', coords: [-64.62, 18.42] }
+      ];
+
+      // Split Alaska and Hawaii off the US shape so they stay unhighlighted.
+      // Their polygons are the only US ones west of -129° (or past the
+      // date line, for the far Aleutians).
+      function splitAlaskaHawaii(features) {
+        const us = features.find(f => f.properties.name === 'United States of America');
+        if (!us || us.geometry.type !== 'MultiPolygon') return features;
+        const isFarWest = poly => { const lon = poly[0][0][0]; return lon < -129 || lon > 0; };
+        const farWest = us.geometry.coordinates.filter(isFarWest);
+        us.geometry.coordinates = us.geometry.coordinates.filter(p => !isFarWest(p));
+        return features.concat({
+          type: 'Feature',
+          properties: { name: 'Alaska & Hawaii' },
+          geometry: { type: 'MultiPolygon', coordinates: farWest }
+        });
+      }
+
+      fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json')
+        .then(res => res.json())
+        .then(world => {
+          const svg = d3.select('#travel-map svg');
+          const countries = splitAlaskaHawaii(topojson.feature(world, world.objects.countries).features
+            .filter(f => f.properties.name !== 'Antarctica'));
+          const projection = d3.geoNaturalEarth1()
+            .fitWidth(960, { type: 'FeatureCollection', features: countries });
+          const path = d3.geoPath(projection);
+          // Crop the map to the land so there's no empty band at the bottom.
+          const [[, top], [, bottom]] = path.bounds({ type: 'FeatureCollection', features: countries });
+          svg.attr('viewBox', `0 ${Math.floor(top)} 960 ${Math.ceil(bottom - top)}`);
+
+          svg.selectAll('path')
+            .data(countries)
+            .join('path')
+            .attr('class', d => 'country' + (visitedCountries.includes(d.properties.name) ? ' visited' : ''))
+            .attr('d', path)
+            .append('title')
+            .text(d => d.properties.name);
+
+          svg.selectAll('circle')
+            .data(smallPlaces)
+            .join('circle')
+            .attr('class', 'visited-dot')
+            .attr('r', 3.5)
+            .attr('cx', d => projection(d.coords)[0])
+            .attr('cy', d => projection(d.coords)[1])
+            .append('title')
+            .text(d => d.name);
+        })
+        .catch(() => { document.getElementById('travel-map').style.display = 'none'; });
+    </script>
+
+    <script>
+      // al-folio layout: buttons sit under the text, not under the thumbnail
+      document.querySelectorAll('.publication-item').forEach(it => {
+        const l = it.querySelector('.publication-thumbnail .publication-links'), c = it.querySelector('.publication-content');
+        if (l && c) { l.classList.add('af-links'); c.appendChild(l); }
+      });
+    </script>
+      <script>
+      // Day / night toggle: follows the system setting until clicked, then remembers the choice.
+      (function () {
+        const btn = document.getElementById('theme-toggle'), root = document.documentElement;
+        const sysLight = window.matchMedia('(prefers-color-scheme: light)');
+        const current = () => root.getAttribute('data-theme') || (sysLight.matches ? 'light' : 'dark');
+        function label() {
+          const next = current() === 'light' ? 'night' : 'day';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode'); btn.title = 'Switch to ' + next + ' mode';
+        }
+        btn.addEventListener('click', () => {
+          const t = current() === 'light' ? 'dark' : 'light';
+          root.setAttribute('data-theme', t);
+          try { localStorage.setItem('theme', t); } catch (e) {}
+          label();
+        });
+        sysLight.addEventListener('change', label);
+        label();
+      })();
+    </script>
+    <script>
+      // "Misc" menu in the top bar (Art, Adventures): hover on desktop, click/tap anywhere.
+      (function () {
+        const g = document.querySelector('.nav-group'); if (!g) return;
+        const btn = g.querySelector('.nav-group-btn');
+        const set = open => { g.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+        btn.addEventListener('click', e => { e.stopPropagation(); set(!g.classList.contains('open')); });
+        g.querySelectorAll('.nav-menu a').forEach(a => a.addEventListener('click', () => set(false)));
+        document.addEventListener('click', e => { if (!g.contains(e.target)) set(false); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+      })();
+    </script>
+</body>
+</html>
