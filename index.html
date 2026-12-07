@@ -1453,6 +1453,25 @@
         .beyond-head h2 { width: 100%; padding-bottom: 0.2rem; }
         .beyond-head::after { display: none; }
       }
+
+      /* News */
+      .news-list { list-style: none; margin: 0; padding: 0; }
+      .news-list li {
+        display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding: 0.75rem 0.2rem; align-items: baseline;
+        border-bottom: 1px solid var(--af-divider); line-height: 1.55;
+      }
+      .news-list li:last-child { border-bottom: none; }
+      .news-date { color: var(--af-theme); font-weight: 600; font-size: 0.92rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .news-text { color: var(--af-text); }
+      .news-text a { color: var(--af-theme); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--af-theme) 35%, transparent); }
+      .news-text a:hover { border-bottom-color: var(--af-theme); }
+      @media (max-width: 640px) { .news-list li { grid-template-columns: 1fr; gap: 0.1rem; } }
+
+      /* whole publication card opens the paper */
+      .publication-item[data-href] { cursor: pointer; transition: transform 0.18s ease, box-shadow 0.18s ease; }
+      .publication-item[data-href]:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+      .publication-item[data-href]:hover .publication-title a { color: var(--af-theme); }
+      .publication-drops, .pub-dropdown { cursor: auto; }
       .af-links { margin-top: 0.5rem; justify-content: flex-start; }
       @media (max-width: 768px) {
         #container { grid-template-columns: 1fr; }
@@ -1508,6 +1527,7 @@
             <div class="nav-menu" role="menu">
               <a href="#art" role="menuitem"><span aria-hidden="true">🎨</span> Art</a>
               <a href="#adventures" role="menuitem"><span aria-hidden="true">🏔️</span> Adventures</a>
+              <a href="#news" role="menuitem"><span aria-hidden="true">📰</span> News</a>
             </div>
           </div>
         </nav>
@@ -1591,7 +1611,7 @@
             arXiv preprint, 2026
           </div>
           <div class="publication-tldr">
-            <span class="tldr-label">TL;DR:</span>Robot co-design from language: a training-free framework that turns a prompt and a stock robot into an optimized body, controller, and 3D-printable parts across arms, grippers, hands, quadrupeds, and humanoids, deployed on real hardware.
+            <span class="tldr-label">TL;DR:</span>Turns a text prompt and a stock robot into an optimized body, controller and 3D-printable parts, tested on real hardware.
           </div>
         </div>
         <div class="publication-drops">
@@ -1860,6 +1880,7 @@
         <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="true"><span class="tab-emoji" aria-hidden="true">🛠️</span>Projects</button>
         <button class="tab" role="tab" id="tab-art" aria-controls="art" aria-selected="false" tabindex="-1"><span class="tab-emoji" aria-hidden="true">🎨</span>Art</button>
         <button class="tab" role="tab" id="tab-adventures" aria-controls="adventures" aria-selected="false" tabindex="-1"><span class="tab-emoji" aria-hidden="true">🏔️</span>Adventures</button>
+        <button class="tab" role="tab" id="tab-news" aria-controls="news" aria-selected="false" tabindex="-1"><span class="tab-emoji" aria-hidden="true">📰</span>News</button>
       </div>
       </div>
 
@@ -1880,6 +1901,23 @@
 
       <div id="adventures-grid"></div>
       <p id="adventures-empty" style="display:none;">No adventure photos found yet.</p>
+      </div>
+      <div class="tabpanel" id="news" role="tabpanel" aria-labelledby="tab-news" hidden>
+        <ul class="news-list">
+          <li><span class="news-date">Dec 2026</span><span class="news-text"><a href="https://arxiv.org/abs/2612.06259">Language to Co-Design (L2D)</a> is out on arXiv.</span></li>
+          <li><span class="news-date">Nov 2026</span><span class="news-text">Our multi-AUV shark-tracking paper was accepted to <i>IEEE Journal of Oceanic Engineering</i>.</span></li>
+          <li><span class="news-date">2026</span><span class="news-text">Gave a spotlight talk on L2D at CoRL 2026.</span></li>
+          <li><span class="news-date">2026</span><span class="news-text">Co-organized the Beneath the Policy workshop at CoRL 2026.</span></li>
+          <li><span class="news-date">2026</span><span class="news-text">Named a Liebmann Fellowship finalist, and received an NSF ACCESS compute grant.</span></li>
+          <li><span class="news-date">2026</span><span class="news-text">Reviewer for RA-L, ICLR 2027 and ICRA 2027.</span></li>
+          <li><span class="news-date">May 2026</span><span class="news-text">ROBOTIS now sells an open-source <a href="https://an-axolotl.github.io/HouseofDextra/">House of Dextra</a> hand bundle.</span></li>
+          <li><span class="news-date">2026</span><span class="news-text"><a href="https://an-axolotl.github.io/HouseofDextra/">House of Dextra</a> was accepted to ICLR 2026.</span></li>
+          <li><span class="news-date">Sep 2024</span><span class="news-text">Started my Ph.D. at UC San Diego with Xiaolong Wang and Mike Tolley.</span></li>
+          <li><span class="news-date">2024</span><span class="news-text">Awarded the NSF Graduate Research Fellowship; also a GEM Fellow and ARCS Scholar.</span></li>
+          <li><span class="news-date">2023</span><span class="news-text">CMU RISS Scholar with Deepak Pathak, and Amazon SURE Fellow.</span></li>
+          <li><span class="news-date">2023</span><span class="news-text">Presented multi-robot shark tracking at <a href="https://doi.org/10.1145/3555776.3577749">ACM SAC '23</a>.</span></li>
+          <li><span class="news-date">2023–24</span><span class="news-text">MuddSub reached the RoboSub semifinals two years running.</span></li>
+        </ul>
       </div>
       </section>
     </div>
@@ -2279,6 +2317,20 @@
         document.addEventListener('click', e => { if (!g.contains(e.target)) set(false); });
         document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
       })();
+    </script>
+    <script>
+      // Click anywhere on a publication card to open its paper (same as the title link).
+      document.querySelectorAll('.publication-item').forEach(card => {
+        const link = card.querySelector('.publication-title a') || card.querySelector('.publication-links a[href]');
+        if (!link) return;
+        card.dataset.href = link.href;
+        card.addEventListener('click', e => {
+          if (e.target.closest('a, button, .publication-drops, input, textarea')) return;
+          if (String(window.getSelection())) return;           // let people select/copy text
+          if (e.ctrlKey || e.metaKey) window.open(link.href, '_blank', 'noopener');
+          else window.location.href = link.href;
+        });
+      });
     </script>
 </body>
 </html>
