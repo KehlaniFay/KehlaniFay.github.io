@@ -661,8 +661,9 @@
         column-count: 3;
         column-gap: 0.8rem;
       }
-      #art-grid img{
+      #art-grid img, #art-grid video{
         width: 100%;
+        height: auto;
         display: block;
         margin-bottom: 0.8rem;
         border-radius: 3px;
@@ -676,7 +677,7 @@
         border-bottom: none;
         break-inside: avoid;
       }
-      #art-grid img:hover{
+      #art-grid img:hover, #art-grid video:hover{
         opacity: 0.85;
         transform: scale(1.01);
       }
@@ -838,13 +839,13 @@
         border-color: var(--group-label);
         border-left-color: var(--group-label);
       }
-      #art-grid img,
+      #art-grid img, #art-grid video,
       #adventures-grid img {
         border-radius: 6px;
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
         transition: transform 0.25s ease, box-shadow 0.25s ease;
       }
-      #art-grid img:hover,
+      #art-grid img:hover, #art-grid video:hover,
       #adventures-grid img:hover {
         opacity: 1;
         transform: translateY(-3px);
@@ -853,7 +854,7 @@
 
       @media (prefers-reduced-motion: reduce) {
       .publication-item:hover,
-      #art-grid img:hover,
+      #art-grid img:hover, #art-grid video:hover,
       #adventures-grid img:hover {
           transform: none;
         }
@@ -1069,7 +1070,7 @@
         :where(html:not([data-theme="dark"])) .section-box h2 { color: #11161f; background-color: #f1f4f8; border-bottom-color: #dfe3ea; }
         :where(html:not([data-theme="dark"])) .publication-item { background-color: #f8fafc; border-color: #e1e6ed; }
         :where(html:not([data-theme="dark"])) .publication-item:hover, :where(html:not([data-theme="dark"])) .project-card:hover { border-color: #b9c3d1; }
-        :where(html:not([data-theme="dark"])) .publication-thumbnail video, :where(html:not([data-theme="dark"])) #art-grid img, :where(html:not([data-theme="dark"])) #adventures-grid img { border-color: #e1e6ed; }
+        :where(html:not([data-theme="dark"])) .publication-thumbnail video, :where(html:not([data-theme="dark"])) #art-grid img, :where(html:not([data-theme="dark"])) #art-grid video, :where(html:not([data-theme="dark"])) #adventures-grid img { border-color: #e1e6ed; }
         :where(html:not([data-theme="dark"])) .publication-venue, :where(html:not([data-theme="dark"])) .pub-dropdown-inner { color: #3d4757; }
         :where(html:not([data-theme="dark"])) .publication-tldr { color: #2a3240; }
         :where(html:not([data-theme="dark"])) .publication-links a { color: #4a5567; }
@@ -1118,7 +1119,7 @@
       :where(html[data-theme="light"]) .section-box h2 { color: #11161f; background-color: #f1f4f8; border-bottom-color: #dfe3ea; }
       :where(html[data-theme="light"]) .publication-item { background-color: #f8fafc; border-color: #e1e6ed; }
       :where(html[data-theme="light"]) .publication-item:hover, :where(html[data-theme="light"]) .project-card:hover { border-color: #b9c3d1; }
-      :where(html[data-theme="light"]) .publication-thumbnail video, :where(html[data-theme="light"]) #art-grid img, :where(html[data-theme="light"]) #adventures-grid img { border-color: #e1e6ed; }
+      :where(html[data-theme="light"]) .publication-thumbnail video, :where(html[data-theme="light"]) #art-grid img, :where(html[data-theme="light"]) #art-grid video, :where(html[data-theme="light"]) #adventures-grid img { border-color: #e1e6ed; }
       :where(html[data-theme="light"]) .publication-venue, :where(html[data-theme="light"]) .pub-dropdown-inner { color: #3d4757; }
       :where(html[data-theme="light"]) .publication-tldr { color: #2a3240; }
       :where(html[data-theme="light"]) .publication-links a { color: #4a5567; }
@@ -1237,7 +1238,7 @@
       .project-card:hover .project-link { color: var(--af-theme); border-color: var(--af-theme); }
 
       /* art / adventures / map */
-      #art-grid img, #adventures-grid img { border-color: var(--af-divider); }
+      #art-grid img, #art-grid video, #adventures-grid img { border-color: var(--af-divider); }
       #travel-map { background-color: var(--af-card); border-color: var(--af-divider); box-shadow: none; }
       #travel-map figcaption { color: var(--af-muted); }
       ::selection { background-color: var(--af-theme); color: var(--af-bg); }
@@ -2101,6 +2102,7 @@
         "cubist.png",
         "fall.jpeg",
         "stars.jpg",
+        "ocean_day_cycle.mp4",
         "bus.png",
         "bowl.png",
         "lavalamps.png",
@@ -2122,6 +2124,29 @@
           return;
         }
         images.forEach(filename => {
+          if (/\.(mp4|webm)$/i.test(filename)) {
+            // Only the small poster loads up front; the video file is fetched
+            // when it scrolls into view (the Art tab starts hidden) and pauses off-screen.
+            const v = document.createElement('video');
+            v.poster = 'art/' + filename.replace(/\.[^/.]+$/, '') + '.jpg';
+            v.muted = v.loop = v.playsInline = true;
+            v.setAttribute('muted', '');
+            v.preload = 'none';
+            v.setAttribute('aria-label', filename.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' '));
+            v.width = 960; v.height = 540;
+            grid.appendChild(v);
+            const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+            new IntersectionObserver(([e]) => {
+              if (e.isIntersecting) {
+                if (!v.src) v.src = 'art/' + filename;
+                if (!reduce) v.play().catch(() => {});
+              } else if (v.src) {
+                v.pause();
+              }
+            }, { rootMargin: '200px' }).observe(v);
+            if (reduce) v.controls = true;
+            return;
+          }
           const img = document.createElement('img');
           img.src = 'art/' + filename;
           img.alt = imageLinks[filename] ? imageLinks[filename][1]
