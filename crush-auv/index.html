@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crush AUV | Kehlani Fay</title>
+<meta name="description" content="Crush AUV: A compact underwater robot for stereo vision research.">
+<meta property="og:type" content="website"><meta property="og:title" content="Crush AUV"><meta property="og:description" content="A compact underwater robot for stereo vision research">
+<meta property="og:url" content="https://kehlanifay.github.io/crush-auv/"><meta property="og:image" content="https://kehlanifay.github.io/crush-auv/img/front.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STGLQW4BJX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-STGLQW4BJX');
+(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link rel="stylesheet" href="../projects/project.css">
+</head>
+<body>
+<nav class="top" aria-label="Site"><div><a class="brand" href="../">Kehlani Fay</a><a href="../#publications">Publications</a><a class="here" href="../#projects">Projects</a><button id="theme" type="button"></button></div></nav>
+<header class="hero plain"><div class="in"><h1>Crush AUV</h1><p class="sub">A compact underwater robot for stereo vision research</p><p class="by">Mechanical design by Kehlani Fay, for MuddSub</p><div class="btns"><a class="btn" href="https://github.com/An-Axolotl/underwater-robot-cad" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>CAD</a><a class="btn" href="https://robonation.org/app/uploads/sites/4/2023/06/TDR_MuddSub_RS2023_hLdei7z.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i>2023 Report</a></div></div><div class="lead"><figure class="paper narrow" style="--w:860px;margin-block:0"><img src="img/front.jpg" width="1200" height="900" alt="Front view of the Crush underwater robot with a wide camera window"></figure></div><nav class="jump" aria-label="On this page"><a href="#design">Design</a><a href="#size">Size</a><a href="#cad-files">CAD files</a></nav></header>
+<main>
+<section class="intro"><p>A competition robot has to be dependable, which makes it a poor place to try new ideas. MuddSub needed a second platform that was small, easy to handle in a pool, and built around cameras.</p><p><strong>The key idea:</strong> design the hull around stereo vision. Crush is about <strong>half the size</strong> of the team’s main robot and has two wide windows, one facing forward and one facing down.</p></section>
+<section id="design"><h2>Built around the cameras</h2><p>The wide windows fit ZED 2 stereo cameras, so the robot can combine two views for mapping. The body is a shelled-out aluminum hull, with 3D-printed carbon-fiber mounts for the sensors and motors.</p><figure class=""><video  src="img/orbit.mp4" poster="img/orbit_poster.jpg" width="1280" height="720" muted loop playsinline preload="none" controls aria-label="Orbiting the Crush CAD model in SolidWorks"></video><figcaption>The full assembly in SolidWorks.</figcaption></figure></section>
+<section id="size"><h2>Why make it smaller?</h2><p>A smaller robot is safer to test around people and turns more easily in tight spaces. Ducted Blue Robotics T200 thrusters sit in horizontal and vertical assemblies.</p><figure class=" narrow" style=--w:860px><img src="img/side.jpg" width="1132" height="564" alt="Side view of Crush showing its ducted thrusters" loading=lazy><figcaption>Side view with the ducted thrusters.</figcaption></figure></section>
+<section id="cad-files"><h2>Open CAD</h2><p>The SolidWorks assembly is public, with every part and subassembly included. The original CAD is released under CC0. Vendor parts are bundled so the assembly opens complete, and keep their manufacturers’ terms.</p></section>
+</main>
+<footer><div class="nx"><a href="../#projects">All projects</a><a href="../visual-slam/">Next: Visual SLAM</a></div></footer>
+<script src="../projects/project.js"></script>
+</body>
+</html>

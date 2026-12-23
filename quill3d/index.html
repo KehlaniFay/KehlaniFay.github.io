@@ -4,145 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quill3D | Kehlani Fay</title>
-<meta name="description" content="Quill3D turns a photo into a multi-colour, 3D-printed paper-quilling relief.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Quill3D: from photo to printed paper quilling">
-<meta property="og:description" content="Turns a photo into a multi-colour, 3D-printed paper-quilling relief.">
-<meta property="og:url" content="https://kehlanifay.github.io/quill3d/">
-<meta property="og:image" content="https://kehlanifay.github.io/quill3d/img/hero.jpg">
+<meta name="description" content="Quill3D: Turning photos into 3D-printed paper quilling.">
+<meta property="og:type" content="website"><meta property="og:title" content="Quill3D"><meta property="og:description" content="Turning photos into 3D-printed paper quilling">
+<meta property="og:url" content="https://kehlanifay.github.io/quill3d/"><meta property="og:image" content="https://kehlanifay.github.io/quill3d/img/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-STGLQW4BJX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-STGLQW4BJX');</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0b0b0b;--text:#3d4045;--muted:#6a6e75;--line:#e3e4e6;--accent:#04794f;color-scheme:light}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:#fff;color:var(--text);font:400 1.0625rem/1.7 Inter,system-ui,sans-serif}
-img,video{display:block;width:100%;height:auto}
-a{color:var(--accent);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-h1,h2,h3,.side,.btn{font-family:Archivo,system-ui,sans-serif;color:var(--ink);font-weight:800}
-.side{position:fixed;left:0;top:0;bottom:0;width:210px;padding:0 0 0 40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.5rem;font-size:.84rem;text-transform:uppercase;letter-spacing:.02em}
-.side a{color:var(--ink);text-decoration:none}
-.side a:hover,.side a.on{color:var(--accent)}
-.side .name{background:var(--ink);color:#fff;padding:.25rem .5rem;margin-bottom:.6rem;font-size:.95rem}
-.side .name:hover{color:#fff}
-main{margin-left:210px;padding:40px 40px 0;max-width:1240px}
-.hero{position:relative;padding-left:16%}
-.hero img{aspect-ratio:16/10}
-.title{position:absolute;left:0;bottom:44px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
-.title h1,.title p{background:var(--ink);color:#fff;text-transform:uppercase;font-family:Archivo,sans-serif;font-weight:800}
-.title h1{font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1;padding:.14em .2em}
-.title p{font-size:clamp(.95rem,1.75vw,1.4rem);line-height:1.25;padding:.4em .55em}
-section{padding:88px 0 0;scroll-margin-top:0}
-.intro{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:64px;padding-top:56px}
-.intro p+p{margin-top:1.1rem}
-.intro strong{color:var(--ink);font-weight:600}
-.btn{display:inline-block;margin-top:1.8rem;background:var(--ink);color:#fff;text-decoration:none;text-transform:uppercase;font-size:.88rem;padding:.7rem 1.1rem}
-.btn:hover{background:var(--accent)}
-dl{border-top:3px solid var(--ink);align-self:start;font-size:.92rem}
-dl div{padding:.6rem 0;border-bottom:1px solid var(--line)}
-dt{color:var(--muted);font-size:.82rem}
-dd{margin:0;color:var(--ink);font-weight:500;line-height:1.45}
-h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;text-transform:uppercase;margin-bottom:28px}
-h3{font-size:1.08rem;font-weight:700;margin-bottom:.25rem}
-.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:64px;align-items:start}
-ol{list-style:none;padding:0}
-li{padding:1.05rem 0;border-top:1px solid var(--line)}
-li:first-child{border-top:3px solid var(--ink)}
-figcaption{color:var(--muted);font-size:.88rem;line-height:1.5;padding-top:.65rem}
-.print{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.print img{aspect-ratio:4/5;object-fit:cover}
-.work{display:grid;gap:44px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.pair img{aspect-ratio:3/2;object-fit:cover}
-.pair.wide img{aspect-ratio:446/238}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.trio img{aspect-ratio:4/5;object-fit:cover}
-footer{margin-top:96px;padding:24px 0 48px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
-@media(max-width:900px){
-.side{position:static;width:auto;flex-flow:row wrap;justify-content:flex-start;align-items:center;gap:.5rem 1.1rem;padding:16px 20px}
-.side .name{margin:0}
-main{margin:0;padding:0 20px}
-.hero{padding:0;margin:0 -20px}
-.title{position:static;margin:12px 20px 0}
-.intro,.how{grid-template-columns:minmax(0,1fr);gap:36px}
-.intro{padding-top:36px}section{padding-top:64px}
-.print,.pair,.trio{gap:10px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-STGLQW4BJX');
+(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link rel="stylesheet" href="../projects/project.css">
 </head>
 <body>
-<nav class="side" aria-label="Page">
-  <a class="name" href="../">Kehlani Fay</a>
-  <a href="#overview">Overview</a>
-  <a href="#process">Process</a>
-  <a href="#print">The print</a>
-  <a href="#designs">Designs</a>
-  <a href="https://github.com/An-Axolotl/quill3d">GitHub</a>
-</nav>
+<nav class="top" aria-label="Site"><div><a class="brand" href="../">Kehlani Fay</a><a href="../#publications">Publications</a><a class="here" href="../#projects">Projects</a><button id="theme" type="button"></button></div></nav>
+<header class="hero plain"><div class="in"><h1>Quill3D</h1><p class="sub">Turning photos into 3D-printed paper quilling</p><p class="by">Kehlani Fay</p><div class="btns"><a class="btn" href="https://github.com/An-Axolotl/quill3d" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>Code</a></div></div><div class="lead"><figure class=" narrow" style="--w:1020px;margin-block:0"><img src="img/hero.jpg" width="1800" height="1125" alt="The complete 3D-printed quilled bonsai with green swirled foliage, a brown trunk, a black pot and a white tray"></figure></div><nav class="jump" aria-label="On this page"><a href="#method">Method</a><a href="#print">Print</a><a href="#designs">Designs</a></nav></header>
 <main>
-  <header class="hero">
-    <img src="img/hero.jpg" width="1800" height="1125" alt="The complete 3D-printed quilled bonsai: green swirled foliage, walnut-brown trunk, black pot and white gravel tray">
-    <div class="title"><h1>Quill3D</h1><p>From photo to 3D-printed<br>paper quilling</p></div>
-  </header>
-
-  <section class="intro" id="overview">
-    <div>
-      <p><strong>Quill3D turns a photo into a multi-colour relief you can print.</strong> Paper quilling is the craft of rolling and shaping thin strips of paper into pictures. Here the strips are plastic: each one is an upright wall a single extrusion line wide, about 0.4&nbsp;mm.</p>
-      <p>The software finds the objects in the image, works out which sit in front, and matches each one to a filament colour. It then fills every region with swirls that follow its shape, and slices the result for a Bambu Lab P1S.</p>
-      <a class="btn" href="https://github.com/An-Axolotl/quill3d">View on GitHub</a>
-    </div>
-    <dl>
-      <div><dt>Printed piece</dt><dd>Bonsai</dd></div>
-      <div><dt>Size</dt><dd>153 × 203 × 11.8 mm</dd></div>
-      <div><dt>Material</dt><dd>PLA and wood PLA, 4 filaments, 156 g</dd></div>
-      <div><dt>Print time</dt><dd>10 h 32 min</dd></div>
-    </dl>
-  </section>
-
-  <section id="process">
-    <h2>Process</h2>
-    <div class="how">
-      <ol>
-        <li><h3>Isolate the subject</h3><p>SAM 3 keeps the objects named in a text prompt and removes the background.</p></li>
-        <li><h3>Separate parts and depth</h3><p>Florence-2 and SAM 3 split the image into parts. Depth Anything V2 orders them from back to front.</p></li>
-        <li><h3>Match the filaments</h3><p>Each part takes the closest colour among the filaments on hand, with a dark outline between parts.</p></li>
-        <li><h3>Draw the swirls</h3><p>Regions divide into cells, and each cell becomes one continuous swirl. Nearer parts stand taller.</p></li>
-        <li><h3>Slice and print</h3><p>Bambu Studio slices one solid per colour, with settings that keep the thin strips intact.</p></li>
-      </ol>
-      <figure><video src="img/process.mp4" width="640" height="820" autoplay muted loop playsinline controls aria-label="Bonsai going from input photo through parts, depth and colours to layer-by-layer print preview and the finished print"></video><figcaption>The bonsai, from input photo to finished print.</figcaption></figure>
-    </div>
-  </section>
-
-  <section id="print">
-    <h2>The print</h2>
-    <div class="print">
-      <figure><img loading="lazy" src="img/print.jpg" alt="The complete printed bonsai in its black pot on a white gravel tray"><figcaption>The finished bonsai, printed in four filaments.</figcaption></figure>
-      <figure><img loading="lazy" src="img/detail.jpg" alt="Close-up of brown swirls in the trunk and green swirls in the leaves"><figcaption>Trunk detail. Each swirl prints as one continuous line.</figcaption></figure>
-    </div>
-  </section>
-
-  <section id="designs">
-    <h2>More designs</h2>
-    <div class="work">
-      <figure><div class="pair"><img loading="lazy" src="img/wave_in.jpg" alt="Hokusai's The Great Wave off Kanagawa"><img loading="lazy" src="img/wave_out.jpg" alt="Quilled rendering of the Great Wave"></div><figcaption>Hokusai, <em>The Great Wave off Kanagawa</em>. Original and rendered preview.</figcaption></figure>
-      <figure><div class="pair wide"><img loading="lazy" src="img/banana_in.jpg" alt="Pop-art print of a yellow and black banana"><img loading="lazy" src="img/banana_out.jpg" alt="Quilled rendering of the banana"></div><figcaption>Banana, after Andy Warhol, in three colours. Original and rendered preview.</figcaption></figure>
-      <figure><div class="trio"><img loading="lazy" src="img/colour_pink.jpg" alt="Bonsai rendered with pink blossoms and a black trunk"><img loading="lazy" src="img/colour_green.jpg" alt="Bonsai in the slicer with green leaves and a walnut trunk"><img loading="lazy" src="img/colour_yellow.jpg" alt="Bonsai in the slicer with yellow leaves and a walnut trunk"></div><figcaption>One bonsai, three palettes. Colours change per object without processing the photo again.</figcaption></figure>
-    </div>
-    <a class="btn" href="https://github.com/An-Axolotl/quill3d">See more on GitHub</a>
-  </section>
-  <footer><a href="../#projects">All projects</a></footer>
+<section class="intro"><p>Paper quilling builds pictures from thin, rolled strips of paper. Each piece is made by hand, and a photo gives no instructions for where the strips should go.</p><p><strong>The key idea:</strong> treat each strip as a single line of 3D-printed plastic. Quill3D finds the objects in a photo, fills them with swirls that follow their shape, and prints the result in several colours.</p></section>
+<section id="method"><h2>From photo to strips</h2><div class="grid" style="--n:2;align-items:center"><ol style="margin:0"><li><strong>Isolate.</strong> SAM 3 keeps the objects named in a prompt.</li><li><strong>Decompose.</strong> Florence-2 and SAM 3 split the image into parts. Depth Anything V2 orders them from back to front.</li><li><strong>Colour.</strong> Each part takes the closest filament on hand, and a dark outline separates the parts.</li><li><strong>Quill.</strong> Regions divide into cells, and each cell becomes one continuous swirl.</li><li><strong>Print.</strong> Bambu Studio slices one watertight solid per colour.</li></ol><figure class=""><video  src="img/process.mp4" poster="img/process_poster.jpg" width="640" height="764" muted loop playsinline preload="none" controls aria-label="Bonsai from photo to parts, depth, colours, print preview and finished print"></video><figcaption>The bonsai, from photo to print.</figcaption></figure></div></section>
+<section id="print"><h2>The print</h2><p>The bonsai measures 153 × 203 × 11.8 mm. It uses four filaments and 156 g of plastic, and prints in <strong>10 h 32 min</strong> on a Bambu Lab P1S.</p><div class="grid crop" style="--n:2;--m:2;--ar:4/5"><figure class=""><img src="img/print.jpg" width="1200" height="1433" alt="The complete printed bonsai on a wooden table" loading=lazy><figcaption>The finished bonsai.</figcaption></figure><figure class=""><img src="img/detail.jpg" width="1000" height="1250" alt="Close-up of brown swirls in the trunk" loading=lazy><figcaption>Trunk detail. Each strip is about 0.4 mm wide.</figcaption></figure></div></section>
+<section id="designs"><h2>Does it work on other images?</h2><p>The same pipeline handles prints, paintings and photos. These designs are rendered previews.</p><div class="grid crop" style="--n:2;--m:2;--ar:3/2"><figure class=""><img src="img/wave_in.jpg" width="438" height="300" alt="Hokusai’s The Great Wave off Kanagawa" loading=lazy><figcaption>Hokusai, <em>The Great Wave off Kanagawa</em></figcaption></figure><figure class=""><img src="img/wave_out.jpg" width="449" height="300" alt="Quilled rendering of the Great Wave" loading=lazy><figcaption>Quill3D, four colours</figcaption></figure></div><div class="grid crop" style="--n:2;--m:2;--ar:446/238"><figure class=""><img src="img/banana_in.jpg" width="446" height="238" alt="Pop-art print of a banana" loading=lazy><figcaption>Banana, after Andy Warhol</figcaption></figure><figure class=""><img src="img/banana_out.jpg" width="448" height="238" alt="Quilled rendering of the banana" loading=lazy><figcaption>Quill3D, three colours</figcaption></figure></div><p style="margin-top:3rem">Colours are set per object, so one design can be reprinted in a new palette without processing the photo again.</p><div class="grid crop" style="--n:3;--m:3;--ar:4/5"><figure class=""><img src="img/colour_pink.jpg" width="272" height="340" alt="Bonsai with pink blossoms" loading=lazy><figcaption>Pink</figcaption></figure><figure class=""><img src="img/colour_green.jpg" width="270" height="338" alt="Bonsai with green leaves" loading=lazy><figcaption>Green</figcaption></figure><figure class=""><img src="img/colour_yellow.jpg" width="270" height="338" alt="Bonsai with yellow leaves" loading=lazy><figcaption>Yellow</figcaption></figure></div></section>
 </main>
-<script>
-const links=[...document.querySelectorAll('.side a[href^="#"]')];
-const mark=()=>{let c=links[0];for(const l of links)if(document.querySelector(l.hash).getBoundingClientRect().top<innerHeight*.4)c=l;links.forEach(l=>l.classList.toggle('on',l===c))};
-addEventListener('scroll',mark,{passive:true});mark();
-if(matchMedia('(prefers-reduced-motion:reduce)').matches){const v=document.querySelector('video');v.autoplay=false;v.pause()}
-</script>
+<footer><div class="nx"><a href="../#projects">All projects</a><a href="../muddsub/">Next: MuddSub</a></div></footer>
+<script src="../projects/project.js"></script>
 </body>
 </html>

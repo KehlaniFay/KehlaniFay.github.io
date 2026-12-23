@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual SLAM | Kehlani Fay</title>
+<meta name="description" content="Visual SLAM: Mapping and localization for underwater robots.">
+<meta property="og:type" content="website"><meta property="og:title" content="Visual SLAM"><meta property="og:description" content="Mapping and localization for underwater robots">
+<meta property="og:url" content="https://kehlanifay.github.io/visual-slam/"><meta property="og:image" content="https://kehlanifay.github.io/visual-slam/img/map.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STGLQW4BJX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-STGLQW4BJX');
+(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link rel="stylesheet" href="../projects/project.css">
+</head>
+<body>
+<nav class="top" aria-label="Site"><div><a class="brand" href="../">Kehlani Fay</a><a href="../#publications">Publications</a><a class="here" href="../#projects">Projects</a><button id="theme" type="button"></button></div></nav>
+<header class="hero full"><div class="in"><img class="bg" src="img/map.jpg" width="1464" height="1461" alt=""><div class="txt"><h1>Visual SLAM</h1><p class="sub">Mapping and localization for underwater robots</p><p class="by">MuddSub, Harvey Mudd College</p><div class="btns"><a class="btn" href="https://robonation.org/app/uploads/sites/4/2023/06/TDR_MuddSub_RS2023_hLdei7z.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i>2023 Report</a><a class="btn" href="https://www.muddsub.org/" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i>Team Website</a></div></div></div><nav class="jump" aria-label="On this page"><a href="#mapping">Mapping</a><a href="#localization">Localization</a><a href="#q-a">Q &amp; A</a></nav></header>
+<main>
+<section class="intro"><p>An underwater robot has no GPS, and currents push it off course without any outside reference. To know where it is, it must <strong>build a map and locate itself in that map</strong> at the same time.</p><p><strong>The key idea:</strong> no single sensor is enough. Fusing cameras, depth and inertial measurements gives better maps than vision alone.</p></section>
+<section id="mapping"><h2>Dense maps from fused sensors</h2><p>The team combined color, depth and inertial data to build a 3D point cloud and recover the path of the camera through it. The work supports <a href="../crush-auv/">Crush</a>, which carries stereo cameras behind two wide windows.</p><figure class=" narrow" style=--w:700px><img src="img/map.jpg" width="1464" height="1461" alt="Dense 3D point cloud on black with the estimated camera path in blue" loading=lazy><figcaption>Fused color, depth and inertial map. The estimated path is in blue.</figcaption></figure></section>
+<section id="localization"><h2>Tracking landmarks with FastSLAM 2.0</h2><p>For Alfie, the team implemented FastSLAM 2.0, which tracks the robot with a set of particles and maps landmarks as it moves. It was tested on MRCLAM, a public dataset with known robot and landmark positions.</p><figure class="paper narrow" style=--w:760px><img src="img/fastslam.jpg" width="872" height="614" alt="Plot of true and estimated robot paths with true and estimated landmarks" loading=lazy><figcaption>Estimated path (red) and true path (blue) on MRCLAM, with 10 particles.</figcaption></figure></section>
+<section id="q-a"><h2>Questions &amp; Answers</h2><div class="qa"><h3>Why FastSLAM for the competition robot?</h3><p>It extends beyond vision. The robot can also use its Doppler velocity log, inertial unit and depth sensor.</p><h3>What are the limits of this test?</h3><p>MRCLAM was recorded with wheeled robots, so it does not represent a 3D underwater environment.</p></div></section>
+<p class="credit">Results and figures are from the MuddSub 2023 technical design report by Kehlani A. Fay, James Clinton, Eric Chen, Chris Herrera, Diego Herrera and the MuddSub team.</p>
+</main>
+<footer><div class="nx"><a href="../#projects">All projects</a><a href="../level-1-rocket/">Next: Level 1 Rocket</a></div></footer>
+<script src="../projects/project.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latent Clay | Kehlani Fay</title>
+<meta name="description" content="Latent Clay: Text-to-vase diffusion that outputs watertight, 3D-printable meshes.">
+<meta property="og:type" content="website"><meta property="og:title" content="Latent Clay"><meta property="og:description" content="Text-to-vase diffusion that outputs watertight, 3D-printable meshes">
+<meta property="og:url" content="https://kehlanifay.github.io/latent-clay/"><meta property="og:image" content="https://kehlanifay.github.io/latent-clay/img/process_poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STGLQW4BJX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-STGLQW4BJX');
+(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link rel="stylesheet" href="../projects/project.css">
+</head>
+<body>
+<nav class="top" aria-label="Site"><div><a class="brand" href="../">Kehlani Fay</a><a href="../#publications">Publications</a><a class="here" href="../#projects">Projects</a><button id="theme" type="button"></button></div></nav>
+<header class="hero plain"><div class="in"><h1>Latent Clay</h1><p class="sub">Text-to-vase diffusion that outputs watertight, 3D-printable meshes</p><p class="by">Kehlani Fay</p><div class="btns"><a class="btn" href="https://github.com/An-Axolotl/prompt-2-diffusion-ceramics-generation" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>Code</a><a class="btn" href="https://github.com/An-Axolotl/prompt-2-diffusion-ceramics-generation/releases/tag/v1.0" target="_blank" rel="noopener"><i class="fas fa-download" aria-hidden="true"></i>Weights</a></div></div><div class="lead"><figure class=" narrow" style="--w:800px;margin-block:0"><video  src="img/process.mp4" poster="img/process_poster.jpg" width="800" height="600" muted loop playsinline preload="metadata" controls aria-label="A text prompt, the diffusion process, the generated vase and four real printed vases"></video></figure></div><nav class="jump" aria-label="On this page"><a href="#results">Results</a><a href="#method">Method</a><a href="#examples">Examples</a><a href="#q-a">Q &amp; A</a></nav></header>
+<main>
+<section class="intro"><p>Turning a written idea into a physical object still takes 3D modelling skill. Most text-to-3D generators do not remove that step: their meshes are often open, self-intersecting or too thin to print.</p><p><strong>The key idea:</strong> a vase is nearly symmetric, so its shape and colour can be unrolled into a single 2D image. A standard image diffusion model can then generate it, and every sample becomes a closed, printable solid.</p></section>
+<section id="results"><h2>From prompt to print</h2><p>Latent Clay generates a vase in about one second. All 210 meshes in the evaluation set are <strong>watertight</strong>, and the printed vases needed no mesh repair.</p><figure class=""><img src="img/real.jpg" width="1600" height="958" alt="Four 3D-printed vases on a table: translucent blue, brown with diagonal slits, cream with triangular cut-outs, and teal" loading=lazy><figcaption>Four printed vases, each generated from one text prompt.</figcaption></figure></section>
+<section id="method"><h2>Why a cylinder map instead of a 3D model?</h2><p>Each vase is stored as a map of <strong>height × angle</strong> that holds radius, colour and wall openings. Shape and surface detail are generated together, by a 126M-parameter network conditioned on CLIP text embeddings.</p><figure class="paper"><img src="img/method.jpg" width="2000" height="488" alt="Pipeline from prompt through CLIP, diffusion, clean-up and mesh to the printed vase" loading=lazy><figcaption>One vase, followed from prompt to print.</figcaption></figure><ul><li><strong>Clean-up</strong> restores symmetry and smooths noise, while keeping ribs and ridges.</li><li><strong>Cut-outs</strong> are drawn by code, and only when the prompt asks for them.</li><li><strong>Meshing</strong> uses a signed-distance field for vases with openings, so walls stay thick enough to print.</li></ul></section>
+<section id="examples"><h2>What can it make?</h2><p>Prompts can control form, glaze, surface relief and cut-outs.</p><figure class=""><img src="img/examples.jpg" width="1800" height="1115" alt="Ten generated vases, each shown with its prompt" loading=lazy><figcaption>Ten prompts and the vases they produce.</figcaption></figure></section>
+<section id="q-a"><h2>Questions &amp; Answers</h2><div class="qa"><h3>Where does the training data come from?</h3><p>It is fully synthetic. A procedural generator makes 50,000 captioned vases, so no scraped 3D data is used.</p><h3>Does it work for other objects?</h3><p>Not yet. The cylinder map suits objects that are close to rotationally symmetric.</p></div></section>
+</main>
+<footer><div class="nx"><a href="../#projects">All projects</a><a href="../quill3d/">Next: Quill3D</a></div></footer>
+<script src="../projects/project.js"></script>
+</body>
+</html>

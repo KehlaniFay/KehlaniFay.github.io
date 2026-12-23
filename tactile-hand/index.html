@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tactile Hand | Kehlani Fay</title>
+<meta name="description" content="Tactile Hand: Low-cost touch sensing for dexterous robot hands.">
+<meta property="og:type" content="website"><meta property="og:title" content="Tactile Hand"><meta property="og:description" content="Low-cost touch sensing for dexterous robot hands">
+<meta property="og:url" content="https://kehlanifay.github.io/tactile-hand/"><meta property="og:image" content="https://kehlanifay.github.io/tactile-hand/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STGLQW4BJX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-STGLQW4BJX');
+(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link rel="stylesheet" href="../projects/project.css">
+</head>
+<body>
+<nav class="top" aria-label="Site"><div><a class="brand" href="../">Kehlani Fay</a><a href="../#publications">Publications</a><a class="here" href="../#projects">Projects</a><button id="theme" type="button"></button></div></nav>
+<header class="hero full"><div class="in"><img class="bg" src="img/hero.jpg" width="1520" height="1144" alt=""><div class="txt"><h1>Tactile Hand</h1><p class="sub">Low-cost touch sensing for dexterous robot hands</p><p class="by">Kehlani Fay</p><div class="btns"><a class="btn" href="https://github.com/An-Axolotl/tactile-dextra-hand" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>Code</a><a class="btn" href="https://arxiv.org/abs/2610.39044" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i>Related Paper</a></div></div></div><nav class="jump" aria-label="On this page"><a href="#sensors">Sensors</a><a href="#circuit">Circuit</a><a href="#parts">Parts</a></nav></header>
+<main>
+<section class="intro"><p>Cameras lose sight of an object just as the fingers close around it. Touch fills that gap, but many tactile sensors are expensive or hard to integrate.</p><p><strong>The key idea:</strong> use simple force sensors and choose the circuit carefully. Six off-the-shelf sensors and one Arduino let the hand <strong>respond to light touches</strong>.</p></section>
+<section id="sensors"><h2>Where should a hand feel?</h2><p>A round sensor sits on each of the five fingertips, and a square one covers the palm. The hand was originally built to test tactile sensing for robot catching.</p><div class="grid crop" style="--n:2;--m:1;--ar:970/674"><figure class=""><img src="img/open.jpg" width="970" height="674" alt="Open robot hand with round sensors on five fingertips and a square sensor on the palm" loading=lazy><figcaption>Five fingertip sensors and one palm sensor.</figcaption></figure><figure class=""><img src="img/cube.jpg" width="890" height="674" alt="The robot hand grasping a printed cube" loading=lazy><figcaption>Grasping a cube.</figcaption></figure></div><figure class=" narrow" style=--w:520px><img src="img/humanoid.jpg" width="862" height="1144" alt="The tactile hand mounted on a seated humanoid robot" loading=lazy><figcaption>The hand mounted on a humanoid.</figcaption></figure></section>
+<section id="circuit"><h2>Why does it feel light touches?</h2><p>Each sensor forms a voltage divider with a fixed resistance. A typical value is about 10&nbsp;kΩ. Using <strong>200&nbsp;kΩ</strong> instead means that even a small press produces a clear change in voltage.</p><p>The trade-off is that the reading saturates sooner under heavy force.</p><figure class="paper"><img src="img/circuit.jpg" width="1800" height="1030" alt="Circuit diagram of six voltage dividers connected to an Arduino" loading=lazy><figcaption>Six voltage dividers, one per sensor.</figcaption></figure></section>
+<section id="parts"><h2>Parts</h2><div class="scroll"><table><thead><tr><th>Part</th><th class="n">Quantity</th></tr></thead><tbody><tr><th scope="row">Round force sensor (Pololu 1696)</th><td class="n">5</td></tr><tr><th scope="row">Square force sensor (Pololu 1645)</th><td class="n">1</td></tr><tr><th scope="row">100 kΩ resistor</th><td class="n">12</td></tr><tr><th scope="row">Arduino with six analog inputs</th><td class="n">1</td></tr></tbody></table></div></section>
+</main>
+<footer><div class="nx"><a href="../#projects">All projects</a><a href="../legged-tactile/">Next: Legged Tactile</a></div></footer>
+<script src="../projects/project.js"></script>
+</body>
+</html>

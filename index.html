@@ -2053,17 +2053,17 @@
       // Projects: one card each. fit: 'contain' shows the whole image on white (CAD renders).
       // planets_of_interest.jpg background: NASA, STScI, Caltech/IPAC (Roman, Gum 31); overlay = orbit and habitable zone of Gaia-ASOI-03055
       const projects = [
-        { img: "planets_of_interest.jpg", fit: "cover", tag: "Astronomy", title: "Planets of Interest", url: "https://github.com/An-Axolotl/Planets-Of-Interest", desc: "Ranking new habitable-zone planet candidates" },
-        { img: "latent_clay.gif", fit: "contain", tag: "Generative Design", title: "Latent Clay", url: "https://github.com/An-Axolotl/prompt-2-diffusion-ceramics-generation", desc: "Text prompt to 3D-printed vase" },
+        { img: "planets_of_interest.jpg", fit: "cover", tag: "Astronomy", title: "Planets of Interest", url: "planets-of-interest/", code: "https://github.com/An-Axolotl/Planets-Of-Interest", desc: "Ranking new planet candidates" },
+        { img: "latent_clay.gif", fit: "contain", tag: "Generative Design", title: "Latent Clay", url: "latent-clay/", code: "https://github.com/An-Axolotl/prompt-2-diffusion-ceramics-generation", desc: "Text prompt to 3D-printed vase" },
         { img: "quill3d_print.jpg", fit: "cover", tag: "3D Printing", title: "Quill3D", url: "quill3d/", code: "https://github.com/An-Axolotl/quill3d", desc: "Photo to 3D-printed paper quilling" },
-        { img: "alfie_ip.png", fit: "cover", tag: "Underwater Robotics", title: "MuddSub", url: "https://www.muddsub.org/", desc: "RoboSub AUV team" },
-        { img: "crush_clean.jpg", fit: "contain", tag: "Mechanical Design", title: "Crush AUV", url: "https://github.com/An-Axolotl/underwater-robot-cad", desc: "Stereo-vision AUV design" },
-        { img: "MuddMap.png", fit: "cover", tag: "Perception", title: "Visual SLAM", url: "https://www.muddsub.org/", desc: "3D point-cloud map" },
-        { img: "rocket_build_launch.gif", fit: "cover", tag: "Aerospace", title: "Level 1 Rocket", url: "https://github.com/An-Axolotl/rocket-level-1", desc: "Build and 3,000+ ft flight" },
-        { img: "catch_real_sim.gif", fit: "cover", tag: "Robot Learning", title: "Catching Arm", url: "https://github.com/An-Axolotl/catching-everything-everywhere-robot-arm", desc: "Sim-to-real RL catching" },
-        { img: "scara_outdoor.jpg", fit: "cover", tag: "Mechatronics", title: "SCARA Arm", url: "https://github.com/An-Axolotl/scara-arm", desc: "3D-printed 4-axis arm" },
-        { img: "tactile_hand.jpg", fit: "cover", tag: "Tactile Sensing", title: "Tactile Hand", url: "https://github.com/An-Axolotl/tactile-dextra-hand", desc: "Fingertip touch sensing" },
-        { img: "legged_tactile.gif", fit: "cover", tag: "Robot Learning", title: "Legged Tactile", url: "https://github.com/An-Axolotl/legged-tactile", desc: "Touch-sensing feet" }
+        { img: "alfie_ip.png", fit: "cover", tag: "Underwater Robotics", title: "MuddSub", url: "muddsub/", code: "https://www.muddsub.org/", desc: "RoboSub AUV team" },
+        { img: "crush_clean.jpg", fit: "contain", tag: "Mechanical Design", title: "Crush AUV", url: "crush-auv/", code: "https://github.com/An-Axolotl/underwater-robot-cad", desc: "Stereo-vision AUV design" },
+        { img: "MuddMap.png", fit: "cover", tag: "Perception", title: "Visual SLAM", url: "visual-slam/", code: "https://www.muddsub.org/", desc: "3D point-cloud map" },
+        { img: "rocket_build_launch.gif", fit: "cover", tag: "Aerospace", title: "Level 1 Rocket", url: "level-1-rocket/", code: "https://github.com/An-Axolotl/rocket-level-1", desc: "Build and 3,000+ ft flight" },
+        { img: "catch_real_sim.gif", fit: "cover", tag: "Robot Learning", title: "Catching Arm", url: "catching-arm/", code: "https://github.com/An-Axolotl/catching-everything-everywhere-robot-arm", desc: "Sim-to-real RL catching" },
+        { img: "scara_outdoor.jpg", fit: "cover", tag: "Mechatronics", title: "SCARA Arm", url: "scara-arm/", code: "https://github.com/An-Axolotl/scara-arm", desc: "3D-printed 4-axis arm" },
+        { img: "tactile_hand.jpg", fit: "cover", tag: "Tactile Sensing", title: "Tactile Hand", url: "tactile-hand/", code: "https://github.com/An-Axolotl/tactile-dextra-hand", desc: "Fingertip touch sensing" },
+        { img: "legged_tactile.gif", fit: "cover", tag: "Robot Learning", title: "Legged Tactile", url: "legged-tactile/", code: "https://github.com/An-Axolotl/legged-tactile", desc: "Touch-sensing feet" }
       ];
 
       function buildProjects() {
@@ -2099,14 +2099,15 @@
           const gh = p.url.includes('github.com');
           const link = document.createElement(p.code ? 'a' : 'span');
           link.className = 'project-link';
-          if (p.code) toLink(link, p.url).setAttribute('aria-label', p.title + ' website');
-          link.innerHTML = gh ? '<i class="fab fa-github"></i> Code' : '<i class="fas fa-globe"></i> Website';
+          if (p.code) toLink(link, p.url).setAttribute('aria-label', p.title + ' webpage');
+          link.innerHTML = gh ? '<i class="fab fa-github"></i> GitHub' : '<i class="fas fa-globe"></i> Webpage';
           body.append(text, link);
           if (p.code) {
             const code = toLink(document.createElement('a'), p.code);
             code.className = 'project-link project-code';
-            code.setAttribute('aria-label', p.title + ' code on GitHub');
-            code.innerHTML = '<i class="fab fa-github"></i> Code';
+            const onGh = p.code.includes('github.com');
+            code.setAttribute('aria-label', p.title + (onGh ? ' on GitHub' : ' team site'));
+            code.innerHTML = onGh ? '<i class="fab fa-github"></i> GitHub' : '<i class="fas fa-users"></i> Team';
             const links = document.createElement('div');
             links.className = 'project-links';
             links.append(link, code);
