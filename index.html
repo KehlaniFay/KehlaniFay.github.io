@@ -983,6 +983,11 @@
 
       .project-card:hover .project-media img { transform: scale(1.02); }
 
+      .project-card.two-links { position: relative; }
+      .project-links { display: flex; flex-shrink: 0; gap: 0.4rem; }
+      .two-links .project-link:first-child::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+      .two-links .project-code { position: relative; z-index: 2; }
+
       .project-body {
         display: flex;
         align-items: flex-end;
@@ -2050,7 +2055,7 @@
       const projects = [
         { img: "planets_of_interest.jpg", fit: "cover", tag: "Astronomy", title: "Planets of Interest", url: "https://github.com/An-Axolotl/Planets-Of-Interest", desc: "Ranking new habitable-zone planet candidates" },
         { img: "latent_clay.gif", fit: "contain", tag: "Generative Design", title: "Latent Clay", url: "https://github.com/An-Axolotl/prompt-2-diffusion-ceramics-generation", desc: "Text prompt to 3D-printed vase" },
-        { img: "quill3d_print.jpg", fit: "cover", tag: "3D Printing", title: "Quill3D", url: "quill3d/", desc: "Photo to 3D-printed paper quilling" },
+        { img: "quill3d_print.jpg", fit: "cover", tag: "3D Printing", title: "Quill3D", url: "quill3d/", code: "https://github.com/An-Axolotl/quill3d", desc: "Photo to 3D-printed paper quilling" },
         { img: "alfie_ip.png", fit: "cover", tag: "Underwater Robotics", title: "MuddSub", url: "https://www.muddsub.org/", desc: "RoboSub AUV team" },
         { img: "crush_clean.jpg", fit: "contain", tag: "Mechanical Design", title: "Crush AUV", url: "https://github.com/An-Axolotl/underwater-robot-cad", desc: "Stereo-vision AUV design" },
         { img: "MuddMap.png", fit: "cover", tag: "Perception", title: "Visual SLAM", url: "https://www.muddsub.org/", desc: "3D point-cloud map" },
@@ -2064,11 +2069,11 @@
       function buildProjects() {
         const grid = document.getElementById('projects-grid');
         projects.forEach(p => {
-          const card = document.createElement('a');
-          card.className = 'project-card';
-          card.href = p.url;
-          card.target = '_blank';
-          card.rel = 'noopener';
+          const toLink = (el, href) => { el.href = href; el.target = '_blank'; el.rel = 'noopener'; return el; };
+          // p.code: the card gets two buttons (page + GitHub), so it is a div and the page link covers it
+          const card = document.createElement(p.code ? 'div' : 'a');
+          card.className = 'project-card' + (p.code ? ' two-links' : '');
+          if (!p.code) toLink(card, p.url);
           const img = document.createElement('img');
           img.src = 'art/' + p.img;
           img.alt = p.title;
@@ -2092,10 +2097,21 @@
           tag.textContent = p.tag;
           text.append(tag, t, d);
           const gh = p.url.includes('github.com');
-          const link = document.createElement('span');
+          const link = document.createElement(p.code ? 'a' : 'span');
           link.className = 'project-link';
+          if (p.code) toLink(link, p.url).setAttribute('aria-label', p.title + ' website');
           link.innerHTML = gh ? '<i class="fab fa-github"></i> Code' : '<i class="fas fa-globe"></i> Website';
           body.append(text, link);
+          if (p.code) {
+            const code = toLink(document.createElement('a'), p.code);
+            code.className = 'project-link project-code';
+            code.setAttribute('aria-label', p.title + ' code on GitHub');
+            code.innerHTML = '<i class="fab fa-github"></i> Code';
+            const links = document.createElement('div');
+            links.className = 'project-links';
+            links.append(link, code);
+            body.append(links);
+          }
           card.append(media, body);
           grid.appendChild(card);
         });
